@@ -1,0 +1,648 @@
+2025-12-07 09:36:42 INFO: Experiment 50 shift 1: 1440 to 2880
+2025-12-07 09:36:44 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=114.46 | Worst=1777.00 | 
+2025-12-07 09:36:44 INFO: Shift 1 finished. Active operations: 6, Waiting operations: 16
+
+2025-12-07 09:36:44 INFO: Experiment 50 shift 2: 2880 to 4320
+2025-12-07 09:36:50 INFO: Generation 050 | Objective=tardiness | Best=686.00 | Avg=3964.29 | Worst=28563.00 | 
+2025-12-07 09:36:50 INFO: Shift 2 finished. Active operations: 8, Waiting operations: 32
+
+2025-12-07 09:36:50 INFO: Experiment 50 shift 3: 4320 to 5760
+2025-12-07 09:37:01 INFO: Generation 050 | Objective=tardiness | Best=36677.00 | Avg=44151.31 | Worst=141957.00 | 
+2025-12-07 09:37:01 INFO: Shift 3 finished. Active operations: 7, Waiting operations: 58
+
+2025-12-07 09:37:01 INFO: Experiment 50 shift 4: 5760 to 7200
+2025-12-07 09:37:13 INFO: Generation 050 | Objective=tardiness | Best=40368.00 | Avg=45832.80 | Worst=99842.00 | 
+2025-12-07 09:37:13 INFO: Shift 4 finished. Active operations: 9, Waiting operations: 54
+
+2025-12-07 09:37:13 INFO: Experiment 50 shift 5: 7200 to 8640
+2025-12-07 09:37:24 INFO: Generation 050 | Objective=tardiness | Best=25306.00 | Avg=33457.50 | Worst=107956.00 | 
+2025-12-07 09:37:24 INFO: Shift 5 finished. Active operations: 6, Waiting operations: 46
+
+2025-12-07 09:37:24 INFO: Experiment 50 shift 6: 8640 to 10080
+2025-12-07 09:37:35 INFO: Generation 050 | Objective=tardiness | Best=30934.00 | Avg=39598.43 | Worst=84723.00 | 
+2025-12-07 09:37:35 INFO: Shift 6 finished. Active operations: 9, Waiting operations: 52
+
+2025-12-07 09:37:35 INFO: Experiment 50 shift 7: 10080 to 11520
+2025-12-07 09:37:44 INFO: Generation 050 | Objective=tardiness | Best=14441.00 | Avg=19523.99 | Worst=87013.00 | 
+2025-12-07 09:37:44 INFO: Shift 7 finished. Active operations: 5, Waiting operations: 45
+
+2025-12-07 09:37:44 INFO: Experiment 50 shift 8: 11520 to 12960
+2025-12-07 09:37:52 INFO: Generation 050 | Objective=tardiness | Best=15339.00 | Avg=20950.46 | Worst=92614.00 | 
+2025-12-07 09:37:52 INFO: Shift 8 finished. Active operations: 6, Waiting operations: 38
+
+2025-12-07 09:37:52 INFO: Experiment 50 shift 9: 12960 to 14400
+2025-12-07 09:38:00 INFO: Generation 050 | Objective=tardiness | Best=23621.00 | Avg=29077.20 | Worst=77048.00 | 
+2025-12-07 09:38:00 INFO: Shift 9 finished. Active operations: 7, Waiting operations: 45
+
+2025-12-07 09:38:00 INFO: Experiment 50 shift 10: 14400 to 15840
+2025-12-07 09:38:09 INFO: Generation 050 | Objective=tardiness | Best=15749.00 | Avg=21190.31 | Worst=99359.00 | 
+2025-12-07 09:38:09 INFO: Shift 10 finished. Active operations: 6, Waiting operations: 46
+
+2025-12-07 09:38:09 INFO: Experiment 50 shift 11: 15840 to 17280
+2025-12-07 09:38:19 INFO: Generation 050 | Objective=tardiness | Best=25630.00 | Avg=30818.67 | Worst=119429.00 | 
+2025-12-07 09:38:19 INFO: Shift 11 finished. Active operations: 6, Waiting operations: 47
+
+2025-12-07 09:38:19 INFO: Experiment 50 shift 12: 17280 to 18720
+2025-12-07 09:38:27 INFO: Generation 050 | Objective=tardiness | Best=9145.00 | Avg=12276.02 | Worst=70093.00 | 
+2025-12-07 09:38:27 INFO: Shift 12 finished. Active operations: 6, Waiting operations: 38
+
+2025-12-07 09:38:27 INFO: Experiment 50 shift 13: 18720 to 20160
+2025-12-07 09:38:35 INFO: Generation 050 | Objective=tardiness | Best=7567.00 | Avg=9192.73 | Worst=36535.00 | 
+2025-12-07 09:38:35 INFO: Shift 13 finished. Active operations: 5, Waiting operations: 38
+
+2025-12-07 09:38:35 INFO: Experiment 50 shift 14: 20160 to 21600
+2025-12-07 09:38:41 INFO: Generation 050 | Objective=tardiness | Best=2258.00 | Avg=5719.15 | Worst=27897.00 | 
+2025-12-07 09:38:41 INFO: Shift 14 finished. Active operations: 4, Waiting operations: 30
+
+2025-12-07 09:38:41 INFO: Experiment 50 shift 15: 21600 to 23040
+2025-12-07 09:38:46 INFO: Generation 050 | Objective=tardiness | Best=3400.00 | Avg=5047.46 | Worst=30537.00 | 
+2025-12-07 09:38:46 INFO: Shift 15 finished. Active operations: 5, Waiting operations: 28
+
+2025-12-07 09:38:46 INFO: Experiment 50 shift 16: 23040 to 24480
+2025-12-07 09:38:51 INFO: Generation 050 | Objective=tardiness | Best=596.00 | Avg=1467.53 | Worst=24928.00 | 
+2025-12-07 09:38:51 INFO: Shift 16 finished. Active operations: 8, Waiting operations: 22
+
+2025-12-07 09:38:51 INFO: Experiment 50 shift 17: 24480 to 25920
+2025-12-07 09:38:56 INFO: Generation 050 | Objective=tardiness | Best=4034.00 | Avg=5037.35 | Worst=33509.00 | 
+2025-12-07 09:38:56 INFO: Shift 17 finished. Active operations: 8, Waiting operations: 32
+
+2025-12-07 09:38:56 INFO: Experiment 50 shift 18: 25920 to 27360
+2025-12-07 09:39:02 INFO: Generation 050 | Objective=tardiness | Best=2934.00 | Avg=5107.68 | Worst=38717.00 | 
+2025-12-07 09:39:02 INFO: Shift 18 finished. Active operations: 8, Waiting operations: 30
+
+2025-12-07 09:39:02 INFO: Experiment 50 shift 19: 27360 to 28800
+2025-12-07 09:39:07 INFO: Generation 050 | Objective=tardiness | Best=776.00 | Avg=2312.00 | Worst=13160.00 | 
+2025-12-07 09:39:07 INFO: Shift 19 finished. Active operations: 6, Waiting operations: 27
+
+2025-12-07 09:39:07 INFO: Experiment 50 shift 20: 28800 to 30240
+2025-12-07 09:39:14 INFO: Generation 050 | Objective=tardiness | Best=3005.00 | Avg=4798.06 | Worst=28003.00 | 
+2025-12-07 09:39:14 INFO: Shift 20 finished. Active operations: 8, Waiting operations: 36
+
+2025-12-07 09:39:14 INFO: ----------------------------------------
+Zeit: 151.80 Sekunden----------------------------------------
+
+2025-12-07 09:39:14 INFO: Experiment 50 finished
+2025-12-07 09:42:14 INFO: GA Experiment 50 finished. CSVs written to output/
+2025-12-07 09:42:59 INFO: Experiment 51 shift 1: 1440 to 2880
+2025-12-07 09:43:01 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=114.46 | Worst=1777.00 | 
+2025-12-07 09:43:01 INFO: Shift 1 finished. Active operations: 6, Waiting operations: 16
+
+2025-12-07 09:43:01 INFO: Experiment 51 shift 2: 2880 to 4320
+2025-12-07 09:43:07 INFO: Generation 050 | Objective=tardiness | Best=686.00 | Avg=3964.29 | Worst=28563.00 | 
+2025-12-07 09:43:07 INFO: Shift 2 finished. Active operations: 8, Waiting operations: 32
+
+2025-12-07 09:43:07 INFO: Experiment 51 shift 3: 4320 to 5760
+2025-12-07 09:43:17 INFO: Generation 050 | Objective=tardiness | Best=36677.00 | Avg=44151.31 | Worst=141957.00 | 
+2025-12-07 09:43:17 INFO: Shift 3 finished. Active operations: 7, Waiting operations: 58
+
+2025-12-07 09:43:17 INFO: Experiment 51 shift 4: 5760 to 7200
+2025-12-07 09:43:30 INFO: Generation 050 | Objective=tardiness | Best=40368.00 | Avg=45832.80 | Worst=99842.00 | 
+2025-12-07 09:43:30 INFO: Shift 4 finished. Active operations: 9, Waiting operations: 54
+
+2025-12-07 09:43:30 INFO: Experiment 51 shift 5: 7200 to 8640
+2025-12-07 09:43:40 INFO: Generation 050 | Objective=tardiness | Best=25306.00 | Avg=33457.50 | Worst=107956.00 | 
+2025-12-07 09:43:40 INFO: Shift 5 finished. Active operations: 6, Waiting operations: 46
+
+2025-12-07 09:43:40 INFO: Experiment 51 shift 6: 8640 to 10080
+2025-12-07 09:43:51 INFO: Generation 050 | Objective=tardiness | Best=30934.00 | Avg=39598.43 | Worst=84723.00 | 
+2025-12-07 09:43:51 INFO: Shift 6 finished. Active operations: 9, Waiting operations: 52
+
+2025-12-07 09:43:51 INFO: Experiment 51 shift 7: 10080 to 11520
+2025-12-07 09:43:59 INFO: Generation 050 | Objective=tardiness | Best=14441.00 | Avg=19523.99 | Worst=87013.00 | 
+2025-12-07 09:43:59 INFO: Shift 7 finished. Active operations: 5, Waiting operations: 45
+
+2025-12-07 09:43:59 INFO: Experiment 51 shift 8: 11520 to 12960
+2025-12-07 09:44:07 INFO: Generation 050 | Objective=tardiness | Best=15339.00 | Avg=20950.46 | Worst=92614.00 | 
+2025-12-07 09:44:07 INFO: Shift 8 finished. Active operations: 6, Waiting operations: 38
+
+2025-12-07 09:44:07 INFO: Experiment 51 shift 9: 12960 to 14400
+2025-12-07 09:44:15 INFO: Generation 050 | Objective=tardiness | Best=23621.00 | Avg=29077.20 | Worst=77048.00 | 
+2025-12-07 09:44:15 INFO: Shift 9 finished. Active operations: 7, Waiting operations: 45
+
+2025-12-07 09:44:15 INFO: Experiment 51 shift 10: 14400 to 15840
+2025-12-07 09:44:24 INFO: Generation 050 | Objective=tardiness | Best=15749.00 | Avg=21190.31 | Worst=99359.00 | 
+2025-12-07 09:44:24 INFO: Shift 10 finished. Active operations: 6, Waiting operations: 46
+
+2025-12-07 09:44:24 INFO: Experiment 51 shift 11: 15840 to 17280
+2025-12-07 09:44:34 INFO: Generation 050 | Objective=tardiness | Best=25630.00 | Avg=30818.67 | Worst=119429.00 | 
+2025-12-07 09:44:34 INFO: Shift 11 finished. Active operations: 6, Waiting operations: 47
+
+2025-12-07 09:44:34 INFO: Experiment 51 shift 12: 17280 to 18720
+2025-12-07 09:44:41 INFO: Generation 050 | Objective=tardiness | Best=9145.00 | Avg=12276.02 | Worst=70093.00 | 
+2025-12-07 09:44:41 INFO: Shift 12 finished. Active operations: 6, Waiting operations: 38
+
+2025-12-07 09:44:41 INFO: Experiment 51 shift 13: 18720 to 20160
+2025-12-07 09:44:49 INFO: Generation 050 | Objective=tardiness | Best=7567.00 | Avg=9192.73 | Worst=36535.00 | 
+2025-12-07 09:44:49 INFO: Shift 13 finished. Active operations: 5, Waiting operations: 38
+
+2025-12-07 09:44:49 INFO: Experiment 51 shift 14: 20160 to 21600
+2025-12-07 09:44:54 INFO: Generation 050 | Objective=tardiness | Best=2258.00 | Avg=5719.15 | Worst=27897.00 | 
+2025-12-07 09:44:55 INFO: Shift 14 finished. Active operations: 4, Waiting operations: 30
+
+2025-12-07 09:44:55 INFO: Experiment 51 shift 15: 21600 to 23040
+2025-12-07 09:45:00 INFO: Generation 050 | Objective=tardiness | Best=3400.00 | Avg=5047.46 | Worst=30537.00 | 
+2025-12-07 09:45:00 INFO: Shift 15 finished. Active operations: 5, Waiting operations: 28
+
+2025-12-07 09:45:00 INFO: Experiment 51 shift 16: 23040 to 24480
+2025-12-07 09:45:04 INFO: Generation 050 | Objective=tardiness | Best=596.00 | Avg=1467.53 | Worst=24928.00 | 
+2025-12-07 09:45:04 INFO: Shift 16 finished. Active operations: 8, Waiting operations: 22
+
+2025-12-07 09:45:04 INFO: Experiment 51 shift 17: 24480 to 25920
+2025-12-07 09:45:10 INFO: Generation 050 | Objective=tardiness | Best=4034.00 | Avg=5037.35 | Worst=33509.00 | 
+2025-12-07 09:45:10 INFO: Shift 17 finished. Active operations: 8, Waiting operations: 32
+
+2025-12-07 09:45:10 INFO: Experiment 51 shift 18: 25920 to 27360
+2025-12-07 09:45:15 INFO: Generation 050 | Objective=tardiness | Best=2934.00 | Avg=5107.68 | Worst=38717.00 | 
+2025-12-07 09:45:15 INFO: Shift 18 finished. Active operations: 8, Waiting operations: 30
+
+2025-12-07 09:45:15 INFO: Experiment 51 shift 19: 27360 to 28800
+2025-12-07 09:45:20 INFO: Generation 050 | Objective=tardiness | Best=776.00 | Avg=2312.00 | Worst=13160.00 | 
+2025-12-07 09:45:20 INFO: Shift 19 finished. Active operations: 6, Waiting operations: 27
+
+2025-12-07 09:45:20 INFO: Experiment 51 shift 20: 28800 to 30240
+2025-12-07 09:45:27 INFO: Generation 050 | Objective=tardiness | Best=3005.00 | Avg=4798.06 | Worst=28003.00 | 
+2025-12-07 09:45:27 INFO: Shift 20 finished. Active operations: 8, Waiting operations: 36
+
+2025-12-07 09:45:27 INFO: ----------------------------------------
+Zeit: 147.90 Sekunden----------------------------------------
+
+2025-12-07 09:45:27 INFO: Experiment 51 finished
+2025-12-07 09:48:29 INFO: GA Experiment 51 finished in 181.61 seconds. CSVs written to output in 181.61 seconds.
+2025-12-15 12:46:11 INFO: Experiment 53 shift 1: 1440 to 2880
+2025-12-15 12:46:13 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=114.46 | Worst=1777.00 | 
+2025-12-15 12:46:13 INFO: Shift 1 finished. Active operations: 6, Waiting operations: 16
+
+2025-12-15 12:46:13 INFO: Experiment 53 shift 2: 2880 to 4320
+2025-12-15 12:46:19 INFO: Generation 050 | Objective=tardiness | Best=686.00 | Avg=3964.29 | Worst=28563.00 | 
+2025-12-15 12:46:19 INFO: Shift 2 finished. Active operations: 8, Waiting operations: 32
+
+2025-12-15 12:46:19 INFO: Experiment 53 shift 3: 4320 to 5760
+2025-12-15 12:46:30 INFO: Generation 050 | Objective=tardiness | Best=36677.00 | Avg=44151.31 | Worst=141957.00 | 
+2025-12-15 12:46:30 INFO: Shift 3 finished. Active operations: 7, Waiting operations: 58
+
+2025-12-15 12:46:30 INFO: Experiment 53 shift 4: 5760 to 7200
+2025-12-15 12:46:43 INFO: Generation 050 | Objective=tardiness | Best=40368.00 | Avg=45832.80 | Worst=99842.00 | 
+2025-12-15 12:46:43 INFO: Shift 4 finished. Active operations: 9, Waiting operations: 54
+
+2025-12-15 12:46:43 INFO: Experiment 53 shift 5: 7200 to 8640
+2025-12-15 12:46:53 INFO: Generation 050 | Objective=tardiness | Best=25306.00 | Avg=33457.50 | Worst=107956.00 | 
+2025-12-15 12:46:53 INFO: Shift 5 finished. Active operations: 6, Waiting operations: 46
+
+2025-12-15 12:46:53 INFO: Experiment 53 shift 6: 8640 to 10080
+2025-12-15 12:47:05 INFO: Generation 050 | Objective=tardiness | Best=30934.00 | Avg=39598.43 | Worst=84723.00 | 
+2025-12-15 12:47:05 INFO: Shift 6 finished. Active operations: 9, Waiting operations: 52
+
+2025-12-15 12:47:05 INFO: Experiment 53 shift 7: 10080 to 11520
+2025-12-15 12:47:13 INFO: Generation 050 | Objective=tardiness | Best=14441.00 | Avg=19523.99 | Worst=87013.00 | 
+2025-12-15 12:47:13 INFO: Shift 7 finished. Active operations: 5, Waiting operations: 45
+
+2025-12-15 12:47:13 INFO: Experiment 53 shift 8: 11520 to 12960
+2025-12-15 12:47:22 INFO: Generation 050 | Objective=tardiness | Best=15339.00 | Avg=20950.46 | Worst=92614.00 | 
+2025-12-15 12:47:22 INFO: Shift 8 finished. Active operations: 6, Waiting operations: 38
+
+2025-12-15 12:47:22 INFO: Experiment 53 shift 9: 12960 to 14400
+2025-12-15 12:47:31 INFO: Generation 050 | Objective=tardiness | Best=23621.00 | Avg=29077.20 | Worst=77048.00 | 
+2025-12-15 12:47:31 INFO: Shift 9 finished. Active operations: 7, Waiting operations: 45
+
+2025-12-15 12:47:31 INFO: Experiment 53 shift 10: 14400 to 15840
+2025-12-15 12:47:39 INFO: Generation 050 | Objective=tardiness | Best=15749.00 | Avg=21190.31 | Worst=99359.00 | 
+2025-12-15 12:47:40 INFO: Shift 10 finished. Active operations: 6, Waiting operations: 46
+
+2025-12-15 12:47:40 INFO: Experiment 53 shift 11: 15840 to 17280
+2025-12-15 12:47:49 INFO: Generation 050 | Objective=tardiness | Best=25630.00 | Avg=30818.67 | Worst=119429.00 | 
+2025-12-15 12:47:49 INFO: Shift 11 finished. Active operations: 6, Waiting operations: 47
+
+2025-12-15 12:47:49 INFO: Experiment 53 shift 12: 17280 to 18720
+2025-12-15 12:47:57 INFO: Generation 050 | Objective=tardiness | Best=9145.00 | Avg=12276.02 | Worst=70093.00 | 
+2025-12-15 12:47:57 INFO: Shift 12 finished. Active operations: 6, Waiting operations: 38
+
+2025-12-15 12:47:57 INFO: Experiment 53 shift 13: 18720 to 20160
+2025-12-15 12:48:04 INFO: Generation 050 | Objective=tardiness | Best=7567.00 | Avg=9192.73 | Worst=36535.00 | 
+2025-12-15 12:48:04 INFO: Shift 13 finished. Active operations: 5, Waiting operations: 38
+
+2025-12-15 12:48:04 INFO: Experiment 53 shift 14: 20160 to 21600
+2025-12-15 12:48:10 INFO: Generation 050 | Objective=tardiness | Best=2258.00 | Avg=5719.15 | Worst=27897.00 | 
+2025-12-15 12:48:10 INFO: Shift 14 finished. Active operations: 4, Waiting operations: 30
+
+2025-12-15 12:48:10 INFO: Experiment 53 shift 15: 21600 to 23040
+2025-12-15 12:48:16 INFO: Generation 050 | Objective=tardiness | Best=3400.00 | Avg=5047.46 | Worst=30537.00 | 
+2025-12-15 12:48:16 INFO: Shift 15 finished. Active operations: 5, Waiting operations: 28
+
+2025-12-15 12:48:16 INFO: Experiment 53 shift 16: 23040 to 24480
+2025-12-15 12:48:20 INFO: Generation 050 | Objective=tardiness | Best=596.00 | Avg=1467.53 | Worst=24928.00 | 
+2025-12-15 12:48:20 INFO: Shift 16 finished. Active operations: 8, Waiting operations: 22
+
+2025-12-15 12:48:20 INFO: Experiment 53 shift 17: 24480 to 25920
+2025-12-15 12:48:26 INFO: Generation 050 | Objective=tardiness | Best=4034.00 | Avg=5037.35 | Worst=33509.00 | 
+2025-12-15 12:48:26 INFO: Shift 17 finished. Active operations: 8, Waiting operations: 32
+
+2025-12-15 12:48:26 INFO: Experiment 53 shift 18: 25920 to 27360
+2025-12-15 12:48:32 INFO: Generation 050 | Objective=tardiness | Best=2934.00 | Avg=5107.68 | Worst=38717.00 | 
+2025-12-15 12:48:32 INFO: Shift 18 finished. Active operations: 8, Waiting operations: 30
+
+2025-12-15 12:48:32 INFO: Experiment 53 shift 19: 27360 to 28800
+2025-12-15 12:48:37 INFO: Generation 050 | Objective=tardiness | Best=776.00 | Avg=2312.00 | Worst=13160.00 | 
+2025-12-15 12:48:37 INFO: Shift 19 finished. Active operations: 6, Waiting operations: 27
+
+2025-12-15 12:48:37 INFO: Experiment 53 shift 20: 28800 to 30240
+2025-12-15 12:48:44 INFO: Generation 050 | Objective=tardiness | Best=3005.00 | Avg=4798.06 | Worst=28003.00 | 
+2025-12-15 12:48:44 INFO: Shift 20 finished. Active operations: 8, Waiting operations: 36
+
+2025-12-15 12:48:44 INFO: ----------------------------------------
+Zeit: 152.43 Sekunden----------------------------------------
+
+2025-12-15 12:48:44 INFO: Experiment 53 finished
+2025-12-15 12:52:07 INFO: GA Experiment 53 finished. CSVs written to output in 203.34 seconds.
+2025-12-15 13:02:30 INFO: Experiment 54 shift 1: 1440 to 2880
+2025-12-15 13:02:30 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=107.62 | Worst=1466.00 | 
+2025-12-15 13:02:31 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=99.88 | Worst=2006.00 | 
+2025-12-15 13:02:32 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=64.72 | Worst=984.00 | 
+2025-12-15 13:02:33 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=93.05 | Worst=1234.00 | 
+2025-12-15 13:02:33 INFO: Shift 1 finished. Active operations: 5, Waiting operations: 17
+
+2025-12-15 13:02:33 INFO: Experiment 54 shift 2: 2880 to 4320
+2025-12-15 13:02:36 INFO: Generation 050 | Objective=tardiness | Best=4089.00 | Avg=5630.80 | Worst=27397.00 | 
+2025-12-15 13:02:38 INFO: Generation 050 | Objective=tardiness | Best=1883.00 | Avg=3884.72 | Worst=29072.00 | 
+2025-12-15 13:02:41 INFO: Generation 050 | Objective=tardiness | Best=2319.00 | Avg=5175.65 | Worst=23403.00 | 
+2025-12-15 13:02:44 INFO: Generation 050 | Objective=tardiness | Best=3520.00 | Avg=5188.65 | Worst=18603.00 | 
+2025-12-15 13:02:44 INFO: Shift 2 finished. Active operations: 4, Waiting operations: 34
+
+2025-12-15 13:02:44 INFO: Experiment 54 shift 3: 4320 to 5760
+2025-12-15 13:02:50 INFO: Generation 050 | Objective=tardiness | Best=50500.00 | Avg=60833.07 | Worst=96354.00 | 
+2025-12-15 13:02:56 INFO: Generation 050 | Objective=tardiness | Best=43606.00 | Avg=53868.70 | Worst=117237.00 | 
+2025-12-15 13:03:01 INFO: Generation 050 | Objective=tardiness | Best=41321.00 | Avg=51499.47 | Worst=104303.00 | 
+2025-12-15 13:03:07 INFO: Generation 050 | Objective=tardiness | Best=50173.00 | Avg=59202.90 | Worst=112196.00 | 
+2025-12-15 13:03:07 INFO: Shift 3 finished. Active operations: 8, Waiting operations: 57
+
+2025-12-15 13:03:07 INFO: Experiment 54 shift 4: 5760 to 7200
+2025-12-15 13:03:13 INFO: Generation 050 | Objective=tardiness | Best=43309.00 | Avg=55004.03 | Worst=139330.00 | 
+2025-12-15 13:03:20 INFO: Generation 050 | Objective=tardiness | Best=52196.00 | Avg=56688.50 | Worst=107027.00 | 
+2025-12-15 13:03:26 INFO: Generation 050 | Objective=tardiness | Best=50405.00 | Avg=58168.38 | Worst=115970.00 | 
+2025-12-15 13:03:32 INFO: Generation 050 | Objective=tardiness | Best=52177.00 | Avg=62081.10 | Worst=100133.00 | 
+2025-12-15 13:03:32 INFO: Shift 4 finished. Active operations: 10, Waiting operations: 56
+
+2025-12-15 13:03:32 INFO: Experiment 54 shift 5: 7200 to 8640
+2025-12-15 13:03:37 INFO: Generation 050 | Objective=tardiness | Best=33760.00 | Avg=41547.55 | Worst=127018.00 | 
+2025-12-15 13:03:43 INFO: Generation 050 | Objective=tardiness | Best=39099.00 | Avg=45703.82 | Worst=91866.00 | 
+2025-12-15 13:03:48 INFO: Generation 050 | Objective=tardiness | Best=36918.00 | Avg=46320.90 | Worst=109832.00 | 
+2025-12-15 13:03:54 INFO: Generation 050 | Objective=tardiness | Best=45828.00 | Avg=51638.82 | Worst=109305.00 | 
+2025-12-15 13:03:54 INFO: Shift 5 finished. Active operations: 6, Waiting operations: 50
+
+2025-12-15 13:03:54 INFO: Experiment 54 shift 6: 8640 to 10080
+2025-12-15 13:03:59 INFO: Generation 050 | Objective=tardiness | Best=32589.00 | Avg=41305.57 | Worst=148184.00 | 
+2025-12-15 13:04:05 INFO: Generation 050 | Objective=tardiness | Best=38501.00 | Avg=42357.38 | Worst=78815.00 | 
+2025-12-15 13:04:10 INFO: Generation 050 | Objective=tardiness | Best=37137.00 | Avg=46201.62 | Worst=131272.00 | 
+2025-12-15 13:04:15 INFO: Generation 050 | Objective=tardiness | Best=43334.00 | Avg=52527.20 | Worst=111449.00 | 
+2025-12-15 13:04:15 INFO: Shift 6 finished. Active operations: 7, Waiting operations: 56
+
+2025-12-15 13:04:15 INFO: Experiment 54 shift 7: 10080 to 11520
+2025-12-15 13:04:19 INFO: Generation 050 | Objective=tardiness | Best=23171.00 | Avg=27465.30 | Worst=62189.00 | 
+2025-12-15 13:04:24 INFO: Generation 050 | Objective=tardiness | Best=28439.00 | Avg=30801.50 | Worst=76681.00 | 
+2025-12-15 13:04:28 INFO: Generation 050 | Objective=tardiness | Best=18444.00 | Avg=27449.95 | Worst=83484.00 | 
+2025-12-15 13:04:32 INFO: Generation 050 | Objective=tardiness | Best=24241.00 | Avg=31073.38 | Worst=91100.00 | 
+2025-12-15 13:04:32 INFO: Shift 7 finished. Active operations: 5, Waiting operations: 40
+
+2025-12-15 13:04:32 INFO: Experiment 54 shift 8: 11520 to 12960
+2025-12-15 13:04:36 INFO: Generation 050 | Objective=tardiness | Best=24621.00 | Avg=26506.75 | Worst=59396.00 | 
+2025-12-15 13:04:40 INFO: Generation 050 | Objective=tardiness | Best=15818.00 | Avg=24793.80 | Worst=82332.00 | 
+2025-12-15 13:04:44 INFO: Generation 050 | Objective=tardiness | Best=25183.00 | Avg=26612.88 | Worst=43028.00 | 
+2025-12-15 13:04:48 INFO: Generation 050 | Objective=tardiness | Best=19034.00 | Avg=21663.15 | Worst=47910.00 | 
+2025-12-15 13:04:48 INFO: Shift 8 finished. Active operations: 7, Waiting operations: 41
+
+2025-12-15 13:04:48 INFO: Experiment 54 shift 9: 12960 to 14400
+2025-12-15 13:04:52 INFO: Generation 050 | Objective=tardiness | Best=29604.00 | Avg=33655.43 | Worst=78916.00 | 
+2025-12-15 13:04:56 INFO: Generation 050 | Objective=tardiness | Best=27298.00 | Avg=36438.97 | Worst=112001.00 | 
+2025-12-15 13:05:00 INFO: Generation 050 | Objective=tardiness | Best=29746.00 | Avg=36016.47 | Worst=79116.00 | 
+2025-12-15 13:05:05 INFO: Generation 050 | Objective=tardiness | Best=24170.00 | Avg=32881.35 | Worst=86363.00 | 
+2025-12-15 13:05:05 INFO: Shift 9 finished. Active operations: 8, Waiting operations: 48
+
+2025-12-15 13:05:05 INFO: Experiment 54 shift 10: 14400 to 15840
+2025-12-15 13:05:09 INFO: Generation 050 | Objective=tardiness | Best=13203.00 | Avg=22045.42 | Worst=80749.00 | 
+2025-12-15 13:05:14 INFO: Generation 050 | Objective=tardiness | Best=22941.00 | Avg=32645.20 | Worst=96573.00 | 
+2025-12-15 13:05:18 INFO: Generation 050 | Objective=tardiness | Best=25852.00 | Avg=30774.00 | Worst=84987.00 | 
+2025-12-15 13:05:23 INFO: Generation 050 | Objective=tardiness | Best=22467.00 | Avg=28860.90 | Worst=75004.00 | 
+2025-12-15 13:05:23 INFO: Shift 10 finished. Active operations: 6, Waiting operations: 46
+
+2025-12-15 13:05:23 INFO: Experiment 54 shift 11: 15840 to 17280
+2025-12-15 13:05:27 INFO: Generation 050 | Objective=tardiness | Best=22615.00 | Avg=26915.17 | Worst=64914.00 | 
+2025-12-15 13:05:32 INFO: Generation 050 | Objective=tardiness | Best=24590.00 | Avg=35766.57 | Worst=87930.00 | 
+2025-12-15 13:05:37 INFO: Generation 050 | Objective=tardiness | Best=22160.00 | Avg=26184.33 | Worst=89754.00 | 
+2025-12-15 13:05:41 INFO: Generation 050 | Objective=tardiness | Best=20970.00 | Avg=33882.57 | Worst=96717.00 | 
+2025-12-15 13:05:41 INFO: Shift 11 finished. Active operations: 8, Waiting operations: 46
+
+2025-12-15 13:05:41 INFO: Experiment 54 shift 12: 17280 to 18720
+2025-12-15 13:05:45 INFO: Generation 050 | Objective=tardiness | Best=10868.00 | Avg=15796.52 | Worst=54598.00 | 
+2025-12-15 13:05:49 INFO: Generation 050 | Objective=tardiness | Best=9796.00 | Avg=13323.77 | Worst=45226.00 | 
+2025-12-15 13:05:53 INFO: Generation 050 | Objective=tardiness | Best=9183.00 | Avg=17507.47 | Worst=61824.00 | 
+2025-12-15 13:05:57 INFO: Generation 050 | Objective=tardiness | Best=16303.00 | Avg=19045.40 | Worst=50281.00 | 
+2025-12-15 13:05:57 INFO: Shift 12 finished. Active operations: 7, Waiting operations: 36
+
+2025-12-15 13:05:57 INFO: Experiment 54 shift 13: 18720 to 20160
+2025-12-15 13:06:00 INFO: Generation 050 | Objective=tardiness | Best=10874.00 | Avg=12467.38 | Worst=32961.00 | 
+2025-12-15 13:06:04 INFO: Generation 050 | Objective=tardiness | Best=11299.00 | Avg=15044.70 | Worst=46762.00 | 
+2025-12-15 13:06:07 INFO: Generation 050 | Objective=tardiness | Best=7441.00 | Avg=11344.77 | Worst=58114.00 | 
+2025-12-15 13:06:11 INFO: Generation 050 | Objective=tardiness | Best=6708.00 | Avg=12114.23 | Worst=53580.00 | 
+2025-12-15 13:06:11 INFO: Shift 13 finished. Active operations: 5, Waiting operations: 33
+
+2025-12-15 13:06:11 INFO: Experiment 54 shift 14: 20160 to 21600
+2025-12-15 13:06:13 INFO: Generation 050 | Objective=tardiness | Best=1527.00 | Avg=3591.53 | Worst=23509.00 | 
+2025-12-15 13:06:16 INFO: Generation 050 | Objective=tardiness | Best=698.00 | Avg=2108.75 | Worst=12996.00 | 
+2025-12-15 13:06:18 INFO: Generation 050 | Objective=tardiness | Best=4238.00 | Avg=5420.10 | Worst=21091.00 | 
+2025-12-15 13:06:21 INFO: Generation 050 | Objective=tardiness | Best=1887.00 | Avg=3957.75 | Worst=25315.00 | 
+2025-12-15 13:06:21 INFO: Shift 14 finished. Active operations: 6, Waiting operations: 29
+
+2025-12-15 13:06:21 INFO: Experiment 54 shift 15: 21600 to 23040
+2025-12-15 13:06:23 INFO: Generation 050 | Objective=tardiness | Best=4689.00 | Avg=6525.77 | Worst=18126.00 | 
+2025-12-15 13:06:26 INFO: Generation 050 | Objective=tardiness | Best=7829.00 | Avg=8899.33 | Worst=28812.00 | 
+2025-12-15 13:06:28 INFO: Generation 050 | Objective=tardiness | Best=5344.00 | Avg=5878.68 | Worst=10450.00 | 
+2025-12-15 13:06:31 INFO: Generation 050 | Objective=tardiness | Best=5822.00 | Avg=8261.27 | Worst=21131.00 | 
+2025-12-15 13:06:31 INFO: Shift 15 finished. Active operations: 8, Waiting operations: 28
+
+2025-12-15 13:06:31 INFO: Experiment 54 shift 16: 23040 to 24480
+2025-12-15 13:06:33 INFO: Generation 050 | Objective=tardiness | Best=1682.00 | Avg=3317.35 | Worst=14278.00 | 
+2025-12-15 13:06:36 INFO: Generation 050 | Objective=tardiness | Best=3135.00 | Avg=3680.00 | Worst=9022.00 | 
+2025-12-15 13:06:38 INFO: Generation 050 | Objective=tardiness | Best=3200.00 | Avg=5310.05 | Worst=33792.00 | 
+2025-12-15 13:06:40 INFO: Generation 050 | Objective=tardiness | Best=1645.00 | Avg=3153.53 | Worst=12692.00 | 
+2025-12-15 13:06:40 INFO: Shift 16 finished. Active operations: 6, Waiting operations: 28
+
+2025-12-15 13:06:40 INFO: Experiment 54 shift 17: 24480 to 25920
+2025-12-15 13:06:43 INFO: Generation 050 | Objective=tardiness | Best=2360.00 | Avg=5369.05 | Worst=31788.00 | 
+2025-12-15 13:06:46 INFO: Generation 050 | Objective=tardiness | Best=4274.00 | Avg=6342.35 | Worst=32403.00 | 
+2025-12-15 13:06:49 INFO: Generation 050 | Objective=tardiness | Best=2798.00 | Avg=4996.93 | Worst=22028.00 | 
+2025-12-15 13:06:52 INFO: Generation 050 | Objective=tardiness | Best=7395.00 | Avg=9933.73 | Worst=27135.00 | 
+2025-12-15 13:06:52 INFO: Shift 17 finished. Active operations: 7, Waiting operations: 30
+
+2025-12-15 13:06:52 INFO: Experiment 54 shift 18: 25920 to 27360
+2025-12-15 13:06:54 INFO: Generation 050 | Objective=tardiness | Best=1756.00 | Avg=4960.35 | Worst=22383.00 | 
+2025-12-15 13:06:57 INFO: Generation 050 | Objective=tardiness | Best=1392.00 | Avg=3576.65 | Worst=33837.00 | 
+2025-12-15 13:07:00 INFO: Generation 050 | Objective=tardiness | Best=3099.00 | Avg=3665.75 | Worst=11652.00 | 
+2025-12-15 13:07:03 INFO: Generation 050 | Objective=tardiness | Best=4094.00 | Avg=5070.38 | Worst=14041.00 | 
+2025-12-15 13:07:03 INFO: Shift 18 finished. Active operations: 7, Waiting operations: 24
+
+2025-12-15 13:07:03 INFO: Experiment 54 shift 19: 27360 to 28800
+2025-12-15 13:07:05 INFO: Generation 050 | Objective=tardiness | Best=1789.00 | Avg=3285.47 | Worst=19346.00 | 
+2025-12-15 13:07:08 INFO: Generation 050 | Objective=tardiness | Best=1272.00 | Avg=3071.00 | Worst=17714.00 | 
+2025-12-15 13:07:10 INFO: Generation 050 | Objective=tardiness | Best=4722.00 | Avg=5638.48 | Worst=14578.00 | 
+2025-12-15 13:07:12 INFO: Generation 050 | Objective=tardiness | Best=1629.00 | Avg=3954.75 | Worst=20001.00 | 
+2025-12-15 13:07:12 INFO: Shift 19 finished. Active operations: 6, Waiting operations: 25
+
+2025-12-15 13:07:12 INFO: Experiment 54 shift 20: 28800 to 30240
+2025-12-15 13:07:16 INFO: Generation 050 | Objective=tardiness | Best=4416.00 | Avg=6810.48 | Worst=29920.00 | 
+2025-12-15 13:07:19 INFO: Generation 050 | Objective=tardiness | Best=3580.00 | Avg=5653.27 | Worst=22331.00 | 
+2025-12-15 13:07:22 INFO: Generation 050 | Objective=tardiness | Best=3463.00 | Avg=6543.23 | Worst=32772.00 | 
+2025-12-15 13:07:25 INFO: Generation 050 | Objective=tardiness | Best=1956.00 | Avg=4433.38 | Worst=23113.00 | 
+2025-12-15 13:07:25 INFO: Shift 20 finished. Active operations: 7, Waiting operations: 38
+
+2025-12-15 13:07:25 INFO: ----------------------------------------
+Zeit: 295.91 Sekunden----------------------------------------
+
+2025-12-15 13:07:26 INFO: Experiment 54 finished
+2025-12-15 13:11:01 INFO: GA Experiment 54 finished. CSVs written to output in 214.87 seconds.
+2025-12-15 13:32:16 INFO: Experiment 55 shift 1: 1440 to 2880
+2025-12-15 13:32:17 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=107.62 | Worst=1466.00 | 
+2025-12-15 13:32:18 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=99.88 | Worst=2006.00 | 
+2025-12-15 13:32:18 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=64.72 | Worst=984.00 | 
+2025-12-15 13:32:19 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=93.05 | Worst=1234.00 | 
+2025-12-15 13:32:20 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=102.30 | Worst=677.00 | 
+2025-12-15 13:32:21 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=161.32 | Worst=2215.00 | 
+2025-12-15 13:32:22 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=141.60 | Worst=1021.00 | 
+2025-12-15 13:32:23 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=143.90 | Worst=1385.00 | 
+2025-12-15 13:32:24 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=54.58 | Worst=599.00 | 
+2025-12-15 13:32:24 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=52.48 | Worst=718.00 | 
+2025-12-15 13:32:25 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=87.30 | Worst=675.00 | 
+2025-12-15 13:32:26 INFO: Generation 050 | Objective=tardiness | Best=0.00 | Avg=45.48 | Worst=746.00 | 
+2025-12-15 13:32:26 INFO: Shift 1 finished. Active operations: 5, Waiting operations: 15
+
+2025-12-15 13:32:26 INFO: Experiment 55 shift 2: 2880 to 4320
+2025-12-15 13:32:29 INFO: Generation 050 | Objective=tardiness | Best=1131.00 | Avg=2448.60 | Worst=12261.00 | 
+2025-12-15 13:32:31 INFO: Generation 050 | Objective=tardiness | Best=1014.00 | Avg=1474.90 | Worst=7511.00 | 
+2025-12-15 13:32:34 INFO: Generation 050 | Objective=tardiness | Best=2883.00 | Avg=3440.15 | Worst=15449.00 | 
+2025-12-15 13:32:36 INFO: Generation 050 | Objective=tardiness | Best=1529.00 | Avg=3030.60 | Worst=23054.00 | 
+2025-12-15 13:32:39 INFO: Generation 050 | Objective=tardiness | Best=708.00 | Avg=4827.23 | Worst=20400.00 | 
+2025-12-15 13:32:42 INFO: Generation 050 | Objective=tardiness | Best=2177.00 | Avg=3660.10 | Worst=19363.00 | 
+2025-12-15 13:32:44 INFO: Generation 050 | Objective=tardiness | Best=1299.00 | Avg=2702.88 | Worst=14386.00 | 
+2025-12-15 13:32:47 INFO: Generation 050 | Objective=tardiness | Best=1108.00 | Avg=1809.33 | Worst=13948.00 | 
+2025-12-15 13:32:50 INFO: Generation 050 | Objective=tardiness | Best=2132.00 | Avg=3531.22 | Worst=16367.00 | 
+2025-12-15 13:32:52 INFO: Generation 050 | Objective=tardiness | Best=984.00 | Avg=2924.45 | Worst=14676.00 | 
+2025-12-15 13:32:55 INFO: Generation 050 | Objective=tardiness | Best=1794.00 | Avg=4628.55 | Worst=21425.00 | 
+2025-12-15 13:32:57 INFO: Generation 050 | Objective=tardiness | Best=1175.00 | Avg=2445.28 | Worst=14921.00 | 
+2025-12-15 13:32:57 INFO: Shift 2 finished. Active operations: 7, Waiting operations: 29
+
+2025-12-15 13:32:57 INFO: Experiment 55 shift 3: 4320 to 5760
+2025-12-15 13:33:03 INFO: Generation 050 | Objective=tardiness | Best=28366.00 | Avg=33707.05 | Worst=90168.00 | 
+2025-12-15 13:33:08 INFO: Generation 050 | Objective=tardiness | Best=32792.00 | Avg=39340.85 | Worst=83275.00 | 
+2025-12-15 13:33:13 INFO: Generation 050 | Objective=tardiness | Best=31853.00 | Avg=42896.05 | Worst=90373.00 | 
+2025-12-15 13:33:18 INFO: Generation 050 | Objective=tardiness | Best=31303.00 | Avg=36729.43 | Worst=106246.00 | 
+2025-12-15 13:33:24 INFO: Generation 050 | Objective=tardiness | Best=33862.00 | Avg=40627.25 | Worst=84170.00 | 
+2025-12-15 13:33:29 INFO: Generation 050 | Objective=tardiness | Best=32615.00 | Avg=35590.53 | Worst=72987.00 | 
+2025-12-15 13:33:34 INFO: Generation 050 | Objective=tardiness | Best=32742.00 | Avg=38295.82 | Worst=79266.00 | 
+2025-12-15 13:33:39 INFO: Generation 050 | Objective=tardiness | Best=32218.00 | Avg=41421.47 | Worst=90964.00 | 
+2025-12-15 13:33:45 INFO: Generation 050 | Objective=tardiness | Best=38285.00 | Avg=43309.15 | Worst=80121.00 | 
+2025-12-15 13:33:50 INFO: Generation 050 | Objective=tardiness | Best=45421.00 | Avg=51748.55 | Worst=100323.00 | 
+2025-12-15 13:33:55 INFO: Generation 050 | Objective=tardiness | Best=33079.00 | Avg=41502.97 | Worst=91325.00 | 
+2025-12-15 13:34:01 INFO: Generation 050 | Objective=tardiness | Best=36817.00 | Avg=42163.28 | Worst=74438.00 | 
+2025-12-15 13:34:01 INFO: Shift 3 finished. Active operations: 9, Waiting operations: 54
+
+2025-12-15 13:34:01 INFO: Experiment 55 shift 4: 5760 to 7200
+2025-12-15 13:34:06 INFO: Generation 050 | Objective=tardiness | Best=33635.00 | Avg=38752.28 | Worst=86652.00 | 
+2025-12-15 13:43:52 INFO: Experiment 56 shift 1: 1440 to 2880
+2025-12-15 13:50:00 INFO: Experiment 57 shift 1: 1440 to 2880
+2025-12-15 13:50:47 INFO: Experiment 58 shift 1: 1440 to 2880
+2025-12-15 13:51:55 INFO: Experiment 59 shift 1: 1440 to 2880
+2025-12-15 13:52:21 INFO: Experiment 60 shift 1: 1440 to 2880
+2025-12-15 13:55:02 INFO: Experiment 61 shift 1: 1440 to 2880
+2025-12-15 13:57:00 INFO: Experiment 62 shift 1: 1440 to 2880
+2025-12-15 13:57:01 INFO: Shift 1 finished. Active operations: 6, Waiting operations: 15
+
+2025-12-15 13:57:01 INFO: Experiment 62 shift 2: 2880 to 4320
+2025-12-15 13:57:04 INFO: Shift 2 finished. Active operations: 6, Waiting operations: 32
+
+2025-12-15 13:57:04 INFO: Experiment 62 shift 3: 4320 to 5760
+2025-12-15 13:57:10 INFO: Shift 3 finished. Active operations: 9, Waiting operations: 60
+
+2025-12-15 13:57:10 INFO: Experiment 62 shift 4: 5760 to 7200
+2025-12-15 13:57:17 INFO: Shift 4 finished. Active operations: 9, Waiting operations: 57
+
+2025-12-15 13:57:17 INFO: Experiment 62 shift 5: 7200 to 8640
+2025-12-15 13:57:23 INFO: Shift 5 finished. Active operations: 6, Waiting operations: 54
+
+2025-12-15 13:57:23 INFO: Experiment 62 shift 6: 8640 to 10080
+2025-12-15 13:57:29 INFO: Shift 6 finished. Active operations: 8, Waiting operations: 54
+
+2025-12-15 13:57:29 INFO: Experiment 62 shift 7: 10080 to 11520
+2025-12-15 13:57:33 INFO: Shift 7 finished. Active operations: 8, Waiting operations: 47
+
+2025-12-15 13:57:33 INFO: Experiment 62 shift 8: 11520 to 12960
+2025-12-15 13:57:38 INFO: Shift 8 finished. Active operations: 5, Waiting operations: 40
+
+2025-12-15 13:57:38 INFO: Experiment 62 shift 9: 12960 to 14400
+2025-12-15 13:57:42 INFO: Shift 9 finished. Active operations: 5, Waiting operations: 45
+
+2025-12-15 13:57:42 INFO: Experiment 62 shift 10: 14400 to 15840
+2025-12-15 13:57:47 INFO: Shift 10 finished. Active operations: 7, Waiting operations: 47
+
+2025-12-15 13:57:47 INFO: Experiment 62 shift 11: 15840 to 17280
+2025-12-15 13:57:52 INFO: Shift 11 finished. Active operations: 6, Waiting operations: 43
+
+2025-12-15 13:57:52 INFO: Experiment 62 shift 12: 17280 to 18720
+2025-12-15 13:57:56 INFO: Shift 12 finished. Active operations: 7, Waiting operations: 38
+
+2025-12-15 13:57:56 INFO: Experiment 62 shift 13: 18720 to 20160
+2025-12-15 13:57:59 INFO: Shift 13 finished. Active operations: 6, Waiting operations: 40
+
+2025-12-15 13:57:59 INFO: Experiment 62 shift 14: 20160 to 21600
+2025-12-15 13:58:02 INFO: Shift 14 finished. Active operations: 5, Waiting operations: 31
+
+2025-12-15 13:58:02 INFO: Experiment 62 shift 15: 21600 to 23040
+2025-12-15 13:58:05 INFO: Shift 15 finished. Active operations: 6, Waiting operations: 29
+
+2025-12-15 13:58:05 INFO: Experiment 62 shift 16: 23040 to 24480
+2025-12-15 13:58:08 INFO: Shift 16 finished. Active operations: 8, Waiting operations: 26
+
+2025-12-15 13:58:08 INFO: Experiment 62 shift 17: 24480 to 25920
+2025-12-15 13:58:10 INFO: Shift 17 finished. Active operations: 8, Waiting operations: 27
+
+2025-12-15 13:58:10 INFO: Experiment 62 shift 18: 25920 to 27360
+2025-12-15 13:58:13 INFO: Shift 18 finished. Active operations: 7, Waiting operations: 28
+
+2025-12-15 13:58:13 INFO: Experiment 62 shift 19: 27360 to 28800
+2025-12-15 13:58:16 INFO: Shift 19 finished. Active operations: 7, Waiting operations: 27
+
+2025-12-15 13:58:16 INFO: Experiment 62 shift 20: 28800 to 30240
+2025-12-15 13:58:20 INFO: Shift 20 finished. Active operations: 6, Waiting operations: 35
+
+2025-12-15 13:58:20 INFO: ----------------------------------------
+Zeit: 79.43 Sekunden----------------------------------------
+
+2025-12-15 13:58:20 INFO: Experiment 62 finished
+2025-12-15 14:02:09 INFO: GA Experiment 62 finished. CSVs written to output in 229.50 seconds.
+2025-12-15 14:02:42 INFO: Experiment 63 shift 1: 1440 to 2880
+2025-12-15 14:02:43 INFO: Shift 1 finished. Active operations: 6, Waiting operations: 16
+
+2025-12-15 14:02:43 INFO: Experiment 63 shift 2: 2880 to 4320
+2025-12-15 14:02:46 INFO: Shift 2 finished. Active operations: 6, Waiting operations: 29
+
+2025-12-15 14:02:46 INFO: Experiment 63 shift 3: 4320 to 5760
+2025-12-15 14:02:52 INFO: Shift 3 finished. Active operations: 7, Waiting operations: 57
+
+2025-12-15 14:02:52 INFO: Experiment 63 shift 4: 5760 to 7200
+2025-12-15 14:02:59 INFO: Shift 4 finished. Active operations: 8, Waiting operations: 56
+
+2025-12-15 14:02:59 INFO: Experiment 63 shift 5: 7200 to 8640
+2025-12-15 14:03:04 INFO: Shift 5 finished. Active operations: 5, Waiting operations: 52
+
+2025-12-15 14:03:04 INFO: Experiment 63 shift 6: 8640 to 10080
+2025-12-15 14:03:11 INFO: Shift 6 finished. Active operations: 9, Waiting operations: 54
+
+2025-12-15 14:03:11 INFO: Experiment 63 shift 7: 10080 to 11520
+2025-12-15 14:03:16 INFO: Shift 7 finished. Active operations: 7, Waiting operations: 46
+
+2025-12-15 14:03:16 INFO: Experiment 63 shift 8: 11520 to 12960
+2025-12-15 14:03:20 INFO: Shift 8 finished. Active operations: 8, Waiting operations: 41
+
+2025-12-15 14:03:20 INFO: Experiment 63 shift 9: 12960 to 14400
+2025-12-15 14:03:25 INFO: Shift 9 finished. Active operations: 5, Waiting operations: 48
+
+2025-12-15 14:03:25 INFO: Experiment 63 shift 10: 14400 to 15840
+2025-12-15 14:03:30 INFO: Shift 10 finished. Active operations: 8, Waiting operations: 50
+
+2025-12-15 14:03:30 INFO: Experiment 63 shift 11: 15840 to 17280
+2025-12-15 14:03:35 INFO: Shift 11 finished. Active operations: 8, Waiting operations: 44
+
+2025-12-15 14:03:35 INFO: Experiment 63 shift 12: 17280 to 18720
+2025-12-15 14:03:39 INFO: Shift 12 finished. Active operations: 6, Waiting operations: 39
+
+2025-12-15 14:03:39 INFO: Experiment 63 shift 13: 18720 to 20160
+2025-12-15 14:03:44 INFO: Shift 13 finished. Active operations: 7, Waiting operations: 37
+
+2025-12-15 14:03:44 INFO: Experiment 63 shift 14: 20160 to 21600
+2025-12-15 14:03:46 INFO: Shift 14 finished. Active operations: 5, Waiting operations: 30
+
+2025-12-15 14:03:46 INFO: Experiment 63 shift 15: 21600 to 23040
+2025-12-15 14:03:49 INFO: Shift 15 finished. Active operations: 7, Waiting operations: 30
+
+2025-12-15 14:03:49 INFO: Experiment 63 shift 16: 23040 to 24480
+2025-12-15 14:03:52 INFO: Shift 16 finished. Active operations: 9, Waiting operations: 24
+
+2025-12-15 14:03:52 INFO: Experiment 63 shift 17: 24480 to 25920
+2025-12-15 14:03:55 INFO: Shift 17 finished. Active operations: 7, Waiting operations: 32
+
+2025-12-15 14:03:55 INFO: Experiment 63 shift 18: 25920 to 27360
+2025-12-15 14:03:59 INFO: Shift 18 finished. Active operations: 6, Waiting operations: 26
+
+2025-12-15 14:03:59 INFO: Experiment 63 shift 19: 27360 to 28800
+2025-12-15 14:04:01 INFO: Shift 19 finished. Active operations: 4, Waiting operations: 28
+
+2025-12-15 14:04:01 INFO: Experiment 63 shift 20: 28800 to 30240
+2025-12-15 14:04:05 INFO: Shift 20 finished. Active operations: 7, Waiting operations: 39
+
+2025-12-15 14:04:05 INFO: ----------------------------------------
+Zeit: 83.03 Sekunden----------------------------------------
+
+2025-12-15 14:04:05 INFO: Experiment 63 finished
+2025-12-15 14:08:07 INFO: GA Experiment 63 finished. CSVs written to output in 241.23 seconds.
+2025-12-15 14:40:32 INFO: Experiment 64 shift 1: 1440 to 2880
+2025-12-15 14:40:33 INFO: Shift 1 finished. Active operations: 6, Waiting operations: 16
+
+2025-12-15 14:40:33 INFO: Experiment 64 shift 2: 2880 to 4320
+2025-12-15 14:40:36 INFO: Shift 2 finished. Active operations: 6, Waiting operations: 29
+
+2025-12-15 14:40:36 INFO: Experiment 64 shift 3: 4320 to 5760
+2025-12-15 14:40:42 INFO: Shift 3 finished. Active operations: 7, Waiting operations: 57
+
+2025-12-15 14:40:42 INFO: Experiment 64 shift 4: 5760 to 7200
+2025-12-15 14:40:49 INFO: Shift 4 finished. Active operations: 8, Waiting operations: 56
+
+2025-12-15 14:40:49 INFO: Experiment 64 shift 5: 7200 to 8640
+2025-12-15 14:40:55 INFO: Shift 5 finished. Active operations: 5, Waiting operations: 52
+
+2025-12-15 14:40:55 INFO: Experiment 64 shift 6: 8640 to 10080
+2025-12-15 14:41:01 INFO: Shift 6 finished. Active operations: 9, Waiting operations: 54
+
+2025-12-15 14:41:01 INFO: Experiment 64 shift 7: 10080 to 11520
+2025-12-15 14:41:06 INFO: Shift 7 finished. Active operations: 7, Waiting operations: 46
+
+2025-12-15 14:41:06 INFO: Experiment 64 shift 8: 11520 to 12960
+2025-12-15 14:41:11 INFO: Shift 8 finished. Active operations: 8, Waiting operations: 41
+
+2025-12-15 14:41:11 INFO: Experiment 64 shift 9: 12960 to 14400
+2025-12-15 14:41:16 INFO: Shift 9 finished. Active operations: 5, Waiting operations: 48
+
+2025-12-15 14:41:16 INFO: Experiment 64 shift 10: 14400 to 15840
+2025-12-15 14:41:21 INFO: Shift 10 finished. Active operations: 8, Waiting operations: 50
+
+2025-12-15 14:41:21 INFO: Experiment 64 shift 11: 15840 to 17280
+2025-12-15 14:41:27 INFO: Shift 11 finished. Active operations: 8, Waiting operations: 44
+
+2025-12-15 14:41:27 INFO: Experiment 64 shift 12: 17280 to 18720
+2025-12-15 14:41:31 INFO: Shift 12 finished. Active operations: 6, Waiting operations: 39
+
+2025-12-15 14:41:31 INFO: Experiment 64 shift 13: 18720 to 20160
+2025-12-15 14:41:35 INFO: Shift 13 finished. Active operations: 7, Waiting operations: 37
+
+2025-12-15 14:41:35 INFO: Experiment 64 shift 14: 20160 to 21600
+2025-12-15 14:41:38 INFO: Shift 14 finished. Active operations: 5, Waiting operations: 30
+
+2025-12-15 14:41:38 INFO: Experiment 64 shift 15: 21600 to 23040
+2025-12-15 14:41:42 INFO: Shift 15 finished. Active operations: 7, Waiting operations: 30
+
+2025-12-15 14:41:42 INFO: Experiment 64 shift 16: 23040 to 24480
+2025-12-15 14:41:44 INFO: Shift 16 finished. Active operations: 9, Waiting operations: 24
+
+2025-12-15 14:41:44 INFO: Experiment 64 shift 17: 24480 to 25920
+2025-12-15 14:41:48 INFO: Shift 17 finished. Active operations: 7, Waiting operations: 32
+
+2025-12-15 14:41:48 INFO: Experiment 64 shift 18: 25920 to 27360
+2025-12-15 14:41:51 INFO: Shift 18 finished. Active operations: 6, Waiting operations: 26
+
+2025-12-15 14:41:51 INFO: Experiment 64 shift 19: 27360 to 28800
+2025-12-15 14:41:54 INFO: Shift 19 finished. Active operations: 4, Waiting operations: 28
+
+2025-12-15 14:41:54 INFO: Experiment 64 shift 20: 28800 to 30240
+2025-12-15 14:41:58 INFO: Shift 20 finished. Active operations: 7, Waiting operations: 39
+
+2025-12-15 14:41:58 INFO: ----------------------------------------
+Zeit: 86.35 Sekunden----------------------------------------
+
+2025-12-15 14:41:58 INFO: Experiment 64 finished
+2025-12-15 14:46:08 INFO: GA Experiment 64 finished. CSVs written to output in 249.68 seconds.

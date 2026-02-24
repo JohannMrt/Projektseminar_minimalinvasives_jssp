@@ -1,0 +1,666 @@
+2025-11-23 20:03:20 INFO: Experiment 4 shift 1: 1440 to 2880
+2025-11-23 20:03:20 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:03:30 INFO: Experiment 5 shift 1: 1440 to 2880
+2025-11-23 20:03:30 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:03:35 INFO: Experiment 6 shift 1: 1440 to 2880
+2025-11-23 20:03:35 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:06:38 INFO: Experiment 7 shift 1: 1440 to 2880
+2025-11-23 20:06:38 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:06:38 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-23 20:06:38 INFO: Model info ---------------
+2025-11-23 20:06:38 INFO: Number of preparable operations: 150
+2025-11-23 20:06:38 INFO: Number of previous operations  : 0
+2025-11-23 20:06:38 INFO: Number of active operation     : 0
+2025-11-23 20:06:38 INFO: Number of variables            : 330
+2025-11-23 20:06:38 INFO: Number of constraints          : 340
+2025-11-23 20:06:38 INFO: Solver info --------------
+2025-11-23 20:06:38 INFO: Status              : OPTIMAL
+2025-11-23 20:06:38 INFO: Objective value     : 0.0
+2025-11-23 20:06:38 INFO: Best objective bound: 0.0
+2025-11-23 20:06:38 INFO: Number of branches  : 123
+2025-11-23 20:06:38 INFO: Wall time           : 0.02
+2025-11-23 20:06:38 INFO: Tardiness cost      : 0
+2025-11-23 20:06:38 INFO: Earliness cost      : 0
+2025-11-23 20:06:38 INFO: Deviation cost      : 0
+2025-11-23 20:06:38 INFO: Experiment 7 shift 2: 2880 to 4320
+2025-11-23 20:06:38 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:06:38 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-23 20:06:38 INFO: Model info ---------------
+2025-11-23 20:06:38 INFO: Number of preparable operations: 175
+2025-11-23 20:06:38 INFO: Number of previous operations  : 150
+2025-11-23 20:06:38 INFO: Number of active operation     : 2
+2025-11-23 20:06:38 INFO: Number of variables            : 393
+2025-11-23 20:06:38 INFO: Number of constraints          : 405
+2025-11-23 20:06:38 INFO: Solver info --------------
+2025-11-23 20:06:38 INFO: Status              : OPTIMAL
+2025-11-23 20:06:38 INFO: Objective value     : 285.0
+2025-11-23 20:06:38 INFO: Best objective bound: 285.0
+2025-11-23 20:06:38 INFO: Number of branches  : 134
+2025-11-23 20:06:38 INFO: Wall time           : 0.03
+2025-11-23 20:06:38 INFO: Tardiness cost      : 0
+2025-11-23 20:06:38 INFO: Earliness cost      : 0
+2025-11-23 20:06:38 INFO: Deviation cost      : 285
+2025-11-23 20:06:38 INFO: Experiment 7 shift 3: 4320 to 5760
+2025-11-23 20:06:38 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:06:38 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-23 20:06:38 INFO: Model info ---------------
+2025-11-23 20:06:38 INFO: Number of preparable operations: 259
+2025-11-23 20:06:38 INFO: Number of previous operations  : 175
+2025-11-23 20:06:38 INFO: Number of active operation     : 3
+2025-11-23 20:06:38 INFO: Number of variables            : 595
+2025-11-23 20:06:38 INFO: Number of constraints          : 608
+2025-11-23 20:06:38 INFO: Solver info --------------
+2025-11-23 20:06:38 INFO: Status              : OPTIMAL
+2025-11-23 20:06:38 INFO: Objective value     : 481.0
+2025-11-23 20:06:38 INFO: Best objective bound: 481.0
+2025-11-23 20:06:38 INFO: Number of branches  : 173
+2025-11-23 20:06:38 INFO: Wall time           : 0.05
+2025-11-23 20:06:38 INFO: Tardiness cost      : 0
+2025-11-23 20:06:38 INFO: Earliness cost      : 0
+2025-11-23 20:06:38 INFO: Deviation cost      : 481
+2025-11-23 20:06:38 INFO: Experiment 7 finished
+2025-11-23 20:08:34 INFO: Experiment 9 shift 1: 1440 to 2880
+2025-11-23 20:08:34 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:08:34 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-23 20:08:34 INFO: Model info ---------------
+2025-11-23 20:08:34 INFO: Number of preparable operations: 150
+2025-11-23 20:08:34 INFO: Number of previous operations  : 0
+2025-11-23 20:08:34 INFO: Number of active operation     : 0
+2025-11-23 20:08:34 INFO: Number of variables            : 330
+2025-11-23 20:08:34 INFO: Number of constraints          : 340
+2025-11-23 20:08:34 INFO: Solver info --------------
+2025-11-23 20:08:34 INFO: Status              : OPTIMAL
+2025-11-23 20:08:34 INFO: Objective value     : 0.0
+2025-11-23 20:08:34 INFO: Best objective bound: 0.0
+2025-11-23 20:08:34 INFO: Number of branches  : 111
+2025-11-23 20:08:34 INFO: Wall time           : 0.02
+2025-11-23 20:08:34 INFO: Tardiness cost      : 0
+2025-11-23 20:08:34 INFO: Earliness cost      : 0
+2025-11-23 20:08:34 INFO: Deviation cost      : 0
+2025-11-23 20:08:34 INFO: Experiment 9 shift 2: 2880 to 4320
+2025-11-23 20:08:34 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:08:34 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-23 20:08:34 INFO: Model info ---------------
+2025-11-23 20:08:34 INFO: Number of preparable operations: 175
+2025-11-23 20:08:34 INFO: Number of previous operations  : 150
+2025-11-23 20:08:34 INFO: Number of active operation     : 2
+2025-11-23 20:08:34 INFO: Number of variables            : 393
+2025-11-23 20:08:34 INFO: Number of constraints          : 405
+2025-11-23 20:08:34 INFO: Solver info --------------
+2025-11-23 20:08:34 INFO: Status              : OPTIMAL
+2025-11-23 20:08:34 INFO: Objective value     : 285.0
+2025-11-23 20:08:34 INFO: Best objective bound: 285.0
+2025-11-23 20:08:34 INFO: Number of branches  : 186
+2025-11-23 20:08:34 INFO: Wall time           : 0.03
+2025-11-23 20:08:34 INFO: Tardiness cost      : 0
+2025-11-23 20:08:34 INFO: Earliness cost      : 0
+2025-11-23 20:08:34 INFO: Deviation cost      : 285
+2025-11-23 20:08:34 INFO: Experiment 9 shift 3: 4320 to 5760
+2025-11-23 20:08:34 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:08:34 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-23 20:08:34 INFO: Model info ---------------
+2025-11-23 20:08:34 INFO: Number of preparable operations: 259
+2025-11-23 20:08:34 INFO: Number of previous operations  : 175
+2025-11-23 20:08:34 INFO: Number of active operation     : 3
+2025-11-23 20:08:34 INFO: Number of variables            : 595
+2025-11-23 20:08:34 INFO: Number of constraints          : 608
+2025-11-23 20:08:34 INFO: Solver info --------------
+2025-11-23 20:08:34 INFO: Status              : OPTIMAL
+2025-11-23 20:08:34 INFO: Objective value     : 481.0
+2025-11-23 20:08:34 INFO: Best objective bound: 481.0
+2025-11-23 20:08:34 INFO: Number of branches  : 119
+2025-11-23 20:08:34 INFO: Wall time           : 0.07
+2025-11-23 20:08:34 INFO: Tardiness cost      : 0
+2025-11-23 20:08:34 INFO: Earliness cost      : 0
+2025-11-23 20:08:34 INFO: Deviation cost      : 481
+2025-11-23 20:08:34 INFO: Experiment 9 finished
+2025-11-23 20:08:57 INFO: Experiment 10 shift 1: 1440 to 2880
+2025-11-23 20:08:57 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:08:57 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-23 20:08:57 INFO: Model info ---------------
+2025-11-23 20:08:57 INFO: Number of preparable operations: 150
+2025-11-23 20:08:57 INFO: Number of previous operations  : 0
+2025-11-23 20:08:57 INFO: Number of active operation     : 0
+2025-11-23 20:08:57 INFO: Number of variables            : 330
+2025-11-23 20:08:57 INFO: Number of constraints          : 340
+2025-11-23 20:08:57 INFO: Solver info --------------
+2025-11-23 20:08:57 INFO: Status              : OPTIMAL
+2025-11-23 20:08:57 INFO: Objective value     : 0.0
+2025-11-23 20:08:57 INFO: Best objective bound: 0.0
+2025-11-23 20:08:57 INFO: Number of branches  : 64
+2025-11-23 20:08:57 INFO: Wall time           : 0.02
+2025-11-23 20:08:57 INFO: Tardiness cost      : 0
+2025-11-23 20:08:57 INFO: Earliness cost      : 0
+2025-11-23 20:08:57 INFO: Deviation cost      : 0
+2025-11-23 20:08:57 INFO: Experiment 10 shift 2: 2880 to 4320
+2025-11-23 20:08:57 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:08:57 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-23 20:08:57 INFO: Model info ---------------
+2025-11-23 20:08:57 INFO: Number of preparable operations: 175
+2025-11-23 20:08:57 INFO: Number of previous operations  : 150
+2025-11-23 20:08:57 INFO: Number of active operation     : 2
+2025-11-23 20:08:57 INFO: Number of variables            : 393
+2025-11-23 20:08:57 INFO: Number of constraints          : 405
+2025-11-23 20:08:57 INFO: Solver info --------------
+2025-11-23 20:08:57 INFO: Status              : OPTIMAL
+2025-11-23 20:08:57 INFO: Objective value     : 285.0
+2025-11-23 20:08:57 INFO: Best objective bound: 285.0
+2025-11-23 20:08:57 INFO: Number of branches  : 186
+2025-11-23 20:08:57 INFO: Wall time           : 0.04
+2025-11-23 20:08:57 INFO: Tardiness cost      : 0
+2025-11-23 20:08:57 INFO: Earliness cost      : 0
+2025-11-23 20:08:57 INFO: Deviation cost      : 285
+2025-11-23 20:08:57 INFO: Experiment 10 shift 3: 4320 to 5760
+2025-11-23 20:08:57 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:08:57 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-23 20:08:57 INFO: Model info ---------------
+2025-11-23 20:08:57 INFO: Number of preparable operations: 259
+2025-11-23 20:08:57 INFO: Number of previous operations  : 175
+2025-11-23 20:08:57 INFO: Number of active operation     : 3
+2025-11-23 20:08:57 INFO: Number of variables            : 595
+2025-11-23 20:08:57 INFO: Number of constraints          : 608
+2025-11-23 20:08:57 INFO: Solver info --------------
+2025-11-23 20:08:57 INFO: Status              : OPTIMAL
+2025-11-23 20:08:57 INFO: Objective value     : 481.0
+2025-11-23 20:08:57 INFO: Best objective bound: 481.0
+2025-11-23 20:08:57 INFO: Number of branches  : 200
+2025-11-23 20:08:57 INFO: Wall time           : 0.07
+2025-11-23 20:08:57 INFO: Tardiness cost      : 0
+2025-11-23 20:08:57 INFO: Earliness cost      : 0
+2025-11-23 20:08:57 INFO: Deviation cost      : 481
+2025-11-23 20:08:57 INFO: Experiment 10 finished
+2025-11-23 20:09:00 INFO: Experiment 11 shift 1: 1440 to 2880
+2025-11-23 20:09:00 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:09:00 INFO: Model weights: w_t = 1, w_e = 1, w_dev = 0
+2025-11-23 20:09:00 INFO: Model info ---------------
+2025-11-23 20:09:00 INFO: Number of preparable operations: 150
+2025-11-23 20:09:00 INFO: Number of previous operations  : 0
+2025-11-23 20:09:00 INFO: Number of active operation     : 0
+2025-11-23 20:09:00 INFO: Number of variables            : 330
+2025-11-23 20:09:00 INFO: Number of constraints          : 340
+2025-11-23 20:09:00 INFO: Solver info --------------
+2025-11-23 20:09:00 INFO: Status              : OPTIMAL
+2025-11-23 20:09:00 INFO: Objective value     : 0.0
+2025-11-23 20:09:00 INFO: Best objective bound: 0.0
+2025-11-23 20:09:00 INFO: Number of branches  : 173
+2025-11-23 20:09:00 INFO: Wall time           : 0.03
+2025-11-23 20:09:00 INFO: Tardiness cost      : 0
+2025-11-23 20:09:00 INFO: Earliness cost      : 0
+2025-11-23 20:09:00 INFO: Deviation cost      : 0
+2025-11-23 20:09:00 INFO: Experiment 11 shift 2: 2880 to 4320
+2025-11-23 20:09:00 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:09:00 INFO: Model weights: w_t = 1, w_e = 1, w_dev = 0
+2025-11-23 20:09:00 INFO: Model info ---------------
+2025-11-23 20:09:00 INFO: Number of preparable operations: 179
+2025-11-23 20:09:00 INFO: Number of previous operations  : 150
+2025-11-23 20:09:00 INFO: Number of active operation     : 3
+2025-11-23 20:09:00 INFO: Number of variables            : 415
+2025-11-23 20:09:00 INFO: Number of constraints          : 428
+2025-11-23 20:09:00 INFO: Solver info --------------
+2025-11-23 20:09:00 INFO: Status              : OPTIMAL
+2025-11-23 20:09:00 INFO: Objective value     : 0.0
+2025-11-23 20:09:00 INFO: Best objective bound: 0.0
+2025-11-23 20:09:00 INFO: Number of branches  : 132
+2025-11-23 20:09:00 INFO: Wall time           : 0.02
+2025-11-23 20:09:00 INFO: Tardiness cost      : 0
+2025-11-23 20:09:00 INFO: Earliness cost      : 0
+2025-11-23 20:09:00 INFO: Deviation cost      : 0
+2025-11-23 20:09:01 INFO: Experiment 11 shift 3: 4320 to 5760
+2025-11-23 20:09:01 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-23 20:09:01 INFO: Model weights: w_t = 1, w_e = 1, w_dev = 0
+2025-11-23 20:09:01 INFO: Model info ---------------
+2025-11-23 20:09:01 INFO: Number of preparable operations: 267
+2025-11-23 20:09:01 INFO: Number of previous operations  : 179
+2025-11-23 20:09:01 INFO: Number of active operation     : 4
+2025-11-23 20:09:01 INFO: Number of variables            : 633
+2025-11-23 20:09:01 INFO: Number of constraints          : 647
+2025-11-23 20:09:01 INFO: Solver info --------------
+2025-11-23 20:09:01 INFO: Status              : OPTIMAL
+2025-11-23 20:09:01 INFO: Objective value     : 33.0
+2025-11-23 20:09:01 INFO: Best objective bound: 33.0
+2025-11-23 20:09:01 INFO: Number of branches  : 321
+2025-11-23 20:09:01 INFO: Wall time           : 0.08
+2025-11-23 20:09:01 INFO: Tardiness cost      : 10
+2025-11-23 20:09:01 INFO: Earliness cost      : 23
+2025-11-23 20:09:01 INFO: Deviation cost      : 0
+2025-11-23 20:09:01 INFO: Experiment 11 finished
+2025-11-24 12:28:47 INFO: Experiment 12 shift 1: 1440 to 2880
+2025-11-24 12:28:47 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:28:47 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-24 12:28:47 INFO: Model info ---------------
+2025-11-24 12:28:47 INFO: Number of preparable operations: 150
+2025-11-24 12:28:47 INFO: Number of previous operations  : 0
+2025-11-24 12:28:47 INFO: Number of active operation     : 0
+2025-11-24 12:28:47 INFO: Number of variables            : 330
+2025-11-24 12:28:47 INFO: Number of constraints          : 340
+2025-11-24 12:28:48 INFO: Solver info --------------
+2025-11-24 12:28:48 INFO: Status              : OPTIMAL
+2025-11-24 12:28:48 INFO: Objective value     : 0.0
+2025-11-24 12:28:48 INFO: Best objective bound: 0.0
+2025-11-24 12:28:48 INFO: Number of branches  : 164
+2025-11-24 12:28:48 INFO: Wall time           : 0.21
+2025-11-24 12:28:48 INFO: Tardiness cost      : 0
+2025-11-24 12:28:48 INFO: Earliness cost      : 0
+2025-11-24 12:28:48 INFO: Deviation cost      : 0
+2025-11-24 12:28:48 INFO: Experiment 12 shift 2: 2880 to 4320
+2025-11-24 12:28:48 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:28:48 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 12:28:48 INFO: Model info ---------------
+2025-11-24 12:28:48 INFO: Number of preparable operations: 175
+2025-11-24 12:28:48 INFO: Number of previous operations  : 150
+2025-11-24 12:28:48 INFO: Number of active operation     : 2
+2025-11-24 12:28:48 INFO: Number of variables            : 393
+2025-11-24 12:28:48 INFO: Number of constraints          : 405
+2025-11-24 12:28:48 INFO: Solver info --------------
+2025-11-24 12:28:48 INFO: Status              : OPTIMAL
+2025-11-24 12:28:48 INFO: Objective value     : 285.0
+2025-11-24 12:28:48 INFO: Best objective bound: 285.0
+2025-11-24 12:28:48 INFO: Number of branches  : 122
+2025-11-24 12:28:48 INFO: Wall time           : 0.04
+2025-11-24 12:28:48 INFO: Tardiness cost      : 0
+2025-11-24 12:28:48 INFO: Earliness cost      : 0
+2025-11-24 12:28:48 INFO: Deviation cost      : 285
+2025-11-24 12:28:48 INFO: Experiment 12 shift 3: 4320 to 5760
+2025-11-24 12:28:48 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:28:48 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 12:28:48 INFO: Model info ---------------
+2025-11-24 12:28:48 INFO: Number of preparable operations: 259
+2025-11-24 12:28:48 INFO: Number of previous operations  : 175
+2025-11-24 12:28:48 INFO: Number of active operation     : 3
+2025-11-24 12:28:48 INFO: Number of variables            : 595
+2025-11-24 12:28:48 INFO: Number of constraints          : 608
+2025-11-24 12:28:48 INFO: Solver info --------------
+2025-11-24 12:28:48 INFO: Status              : OPTIMAL
+2025-11-24 12:28:48 INFO: Objective value     : 481.0
+2025-11-24 12:28:48 INFO: Best objective bound: 481.0
+2025-11-24 12:28:48 INFO: Number of branches  : 188
+2025-11-24 12:28:48 INFO: Wall time           : 0.07
+2025-11-24 12:28:48 INFO: Tardiness cost      : 0
+2025-11-24 12:28:48 INFO: Earliness cost      : 0
+2025-11-24 12:28:48 INFO: Deviation cost      : 481
+2025-11-24 12:28:48 INFO: Experiment 12 finished
+2025-11-24 12:37:40 INFO: Experiment 13 shift 1: 1440 to 2880
+2025-11-24 12:37:40 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:40 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-24 12:37:40 INFO: Model info ---------------
+2025-11-24 12:37:40 INFO: Number of preparable operations: 150
+2025-11-24 12:37:40 INFO: Number of previous operations  : 0
+2025-11-24 12:37:40 INFO: Number of active operation     : 0
+2025-11-24 12:37:40 INFO: Number of variables            : 330
+2025-11-24 12:37:40 INFO: Number of constraints          : 340
+2025-11-24 12:37:40 INFO: Solver info --------------
+2025-11-24 12:37:40 INFO: Status              : OPTIMAL
+2025-11-24 12:37:40 INFO: Objective value     : 0.0
+2025-11-24 12:37:40 INFO: Best objective bound: 0.0
+2025-11-24 12:37:40 INFO: Number of branches  : 128
+2025-11-24 12:37:40 INFO: Wall time           : 0.02
+2025-11-24 12:37:40 INFO: Tardiness cost      : 0
+2025-11-24 12:37:40 INFO: Earliness cost      : 0
+2025-11-24 12:37:40 INFO: Deviation cost      : 0
+2025-11-24 12:37:40 INFO: Experiment 13 shift 2: 2880 to 4320
+2025-11-24 12:37:40 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:40 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 12:37:40 INFO: Model info ---------------
+2025-11-24 12:37:40 INFO: Number of preparable operations: 175
+2025-11-24 12:37:40 INFO: Number of previous operations  : 150
+2025-11-24 12:37:40 INFO: Number of active operation     : 2
+2025-11-24 12:37:40 INFO: Number of variables            : 393
+2025-11-24 12:37:40 INFO: Number of constraints          : 405
+2025-11-24 12:37:40 INFO: Solver info --------------
+2025-11-24 12:37:40 INFO: Status              : OPTIMAL
+2025-11-24 12:37:40 INFO: Objective value     : 285.0
+2025-11-24 12:37:40 INFO: Best objective bound: 285.0
+2025-11-24 12:37:40 INFO: Number of branches  : 115
+2025-11-24 12:37:40 INFO: Wall time           : 0.04
+2025-11-24 12:37:40 INFO: Tardiness cost      : 0
+2025-11-24 12:37:40 INFO: Earliness cost      : 0
+2025-11-24 12:37:40 INFO: Deviation cost      : 285
+2025-11-24 12:37:40 INFO: Experiment 13 shift 3: 4320 to 5760
+2025-11-24 12:37:40 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:40 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 12:37:40 INFO: Model info ---------------
+2025-11-24 12:37:40 INFO: Number of preparable operations: 259
+2025-11-24 12:37:40 INFO: Number of previous operations  : 175
+2025-11-24 12:37:40 INFO: Number of active operation     : 3
+2025-11-24 12:37:40 INFO: Number of variables            : 595
+2025-11-24 12:37:40 INFO: Number of constraints          : 608
+2025-11-24 12:37:40 INFO: Solver info --------------
+2025-11-24 12:37:40 INFO: Status              : OPTIMAL
+2025-11-24 12:37:40 INFO: Objective value     : 481.0
+2025-11-24 12:37:40 INFO: Best objective bound: 481.0
+2025-11-24 12:37:40 INFO: Number of branches  : 276
+2025-11-24 12:37:40 INFO: Wall time           : 0.07
+2025-11-24 12:37:40 INFO: Tardiness cost      : 0
+2025-11-24 12:37:40 INFO: Earliness cost      : 0
+2025-11-24 12:37:40 INFO: Deviation cost      : 481
+2025-11-24 12:37:40 INFO: Experiment 13 finished
+2025-11-24 12:37:47 INFO: Experiment 14 shift 1: 1440 to 2880
+2025-11-24 12:37:47 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:47 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-24 12:37:47 INFO: Model info ---------------
+2025-11-24 12:37:47 INFO: Number of preparable operations: 150
+2025-11-24 12:37:47 INFO: Number of previous operations  : 0
+2025-11-24 12:37:47 INFO: Number of active operation     : 0
+2025-11-24 12:37:47 INFO: Number of variables            : 330
+2025-11-24 12:37:47 INFO: Number of constraints          : 340
+2025-11-24 12:37:47 INFO: Solver info --------------
+2025-11-24 12:37:47 INFO: Status              : OPTIMAL
+2025-11-24 12:37:47 INFO: Objective value     : 0.0
+2025-11-24 12:37:47 INFO: Best objective bound: 0.0
+2025-11-24 12:37:47 INFO: Number of branches  : 95
+2025-11-24 12:37:47 INFO: Wall time           : 0.03
+2025-11-24 12:37:47 INFO: Tardiness cost      : 0
+2025-11-24 12:37:47 INFO: Earliness cost      : 0
+2025-11-24 12:37:47 INFO: Deviation cost      : 0
+2025-11-24 12:37:47 INFO: Experiment 14 shift 2: 2880 to 4320
+2025-11-24 12:37:47 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:47 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 12:37:47 INFO: Model info ---------------
+2025-11-24 12:37:47 INFO: Number of preparable operations: 175
+2025-11-24 12:37:47 INFO: Number of previous operations  : 150
+2025-11-24 12:37:47 INFO: Number of active operation     : 2
+2025-11-24 12:37:47 INFO: Number of variables            : 393
+2025-11-24 12:37:47 INFO: Number of constraints          : 405
+2025-11-24 12:37:48 INFO: Solver info --------------
+2025-11-24 12:37:48 INFO: Status              : OPTIMAL
+2025-11-24 12:37:48 INFO: Objective value     : 285.0
+2025-11-24 12:37:48 INFO: Best objective bound: 285.0
+2025-11-24 12:37:48 INFO: Number of branches  : 186
+2025-11-24 12:37:48 INFO: Wall time           : 0.09
+2025-11-24 12:37:48 INFO: Tardiness cost      : 0
+2025-11-24 12:37:48 INFO: Earliness cost      : 0
+2025-11-24 12:37:48 INFO: Deviation cost      : 285
+2025-11-24 12:37:48 INFO: Experiment 14 shift 3: 4320 to 5760
+2025-11-24 12:37:48 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:48 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 12:37:48 INFO: Model info ---------------
+2025-11-24 12:37:48 INFO: Number of preparable operations: 259
+2025-11-24 12:37:48 INFO: Number of previous operations  : 175
+2025-11-24 12:37:48 INFO: Number of active operation     : 3
+2025-11-24 12:37:48 INFO: Number of variables            : 595
+2025-11-24 12:37:48 INFO: Number of constraints          : 608
+2025-11-24 12:37:48 INFO: Solver info --------------
+2025-11-24 12:37:48 INFO: Status              : OPTIMAL
+2025-11-24 12:37:48 INFO: Objective value     : 481.0
+2025-11-24 12:37:48 INFO: Best objective bound: 481.0
+2025-11-24 12:37:48 INFO: Number of branches  : 276
+2025-11-24 12:37:48 INFO: Wall time           : 0.06
+2025-11-24 12:37:48 INFO: Tardiness cost      : 0
+2025-11-24 12:37:48 INFO: Earliness cost      : 0
+2025-11-24 12:37:48 INFO: Deviation cost      : 481
+2025-11-24 12:37:48 INFO: Experiment 14 finished
+2025-11-24 12:37:56 INFO: Experiment 15 shift 1: 1440 to 2880
+2025-11-24 12:37:56 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:56 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-24 12:37:56 INFO: Model info ---------------
+2025-11-24 12:37:56 INFO: Number of preparable operations: 150
+2025-11-24 12:37:56 INFO: Number of previous operations  : 0
+2025-11-24 12:37:56 INFO: Number of active operation     : 0
+2025-11-24 12:37:56 INFO: Number of variables            : 330
+2025-11-24 12:37:56 INFO: Number of constraints          : 340
+2025-11-24 12:37:56 INFO: Solver info --------------
+2025-11-24 12:37:56 INFO: Status              : OPTIMAL
+2025-11-24 12:37:56 INFO: Objective value     : 0.0
+2025-11-24 12:37:56 INFO: Best objective bound: 0.0
+2025-11-24 12:37:56 INFO: Number of branches  : 105
+2025-11-24 12:37:56 INFO: Wall time           : 0.22
+2025-11-24 12:37:56 INFO: Tardiness cost      : 0
+2025-11-24 12:37:56 INFO: Earliness cost      : 0
+2025-11-24 12:37:56 INFO: Deviation cost      : 0
+2025-11-24 12:37:56 INFO: Experiment 15 shift 2: 2880 to 4320
+2025-11-24 12:37:56 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:56 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 12:37:56 INFO: Model info ---------------
+2025-11-24 12:37:56 INFO: Number of preparable operations: 175
+2025-11-24 12:37:56 INFO: Number of previous operations  : 150
+2025-11-24 12:37:56 INFO: Number of active operation     : 2
+2025-11-24 12:37:56 INFO: Number of variables            : 393
+2025-11-24 12:37:56 INFO: Number of constraints          : 405
+2025-11-24 12:37:56 INFO: Solver info --------------
+2025-11-24 12:37:56 INFO: Status              : OPTIMAL
+2025-11-24 12:37:56 INFO: Objective value     : 285.0
+2025-11-24 12:37:56 INFO: Best objective bound: 285.0
+2025-11-24 12:37:56 INFO: Number of branches  : 77
+2025-11-24 12:37:56 INFO: Wall time           : 0.04
+2025-11-24 12:37:56 INFO: Tardiness cost      : 0
+2025-11-24 12:37:56 INFO: Earliness cost      : 0
+2025-11-24 12:37:56 INFO: Deviation cost      : 285
+2025-11-24 12:37:56 INFO: Experiment 15 shift 3: 4320 to 5760
+2025-11-24 12:37:56 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 12:37:56 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 12:37:56 INFO: Model info ---------------
+2025-11-24 12:37:56 INFO: Number of preparable operations: 259
+2025-11-24 12:37:56 INFO: Number of previous operations  : 175
+2025-11-24 12:37:56 INFO: Number of active operation     : 3
+2025-11-24 12:37:56 INFO: Number of variables            : 595
+2025-11-24 12:37:56 INFO: Number of constraints          : 608
+2025-11-24 12:37:57 INFO: Solver info --------------
+2025-11-24 12:37:57 INFO: Status              : OPTIMAL
+2025-11-24 12:37:57 INFO: Objective value     : 481.0
+2025-11-24 12:37:57 INFO: Best objective bound: 481.0
+2025-11-24 12:37:57 INFO: Number of branches  : 276
+2025-11-24 12:37:57 INFO: Wall time           : 0.07
+2025-11-24 12:37:57 INFO: Tardiness cost      : 0
+2025-11-24 12:37:57 INFO: Earliness cost      : 0
+2025-11-24 12:37:57 INFO: Deviation cost      : 481
+2025-11-24 12:37:57 INFO: Experiment 15 finished
+2025-11-24 13:01:41 INFO: Experiment 16 shift 1: 1440 to 2880
+2025-11-24 13:01:41 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:01:41 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-24 13:01:41 INFO: Model info ---------------
+2025-11-24 13:01:41 INFO: Number of preparable operations: 150
+2025-11-24 13:01:41 INFO: Number of previous operations  : 0
+2025-11-24 13:01:41 INFO: Number of active operation     : 0
+2025-11-24 13:01:41 INFO: Number of variables            : 330
+2025-11-24 13:01:41 INFO: Number of constraints          : 340
+2025-11-24 13:01:41 INFO: Solver info --------------
+2025-11-24 13:01:41 INFO: Status              : OPTIMAL
+2025-11-24 13:01:41 INFO: Objective value     : 0.0
+2025-11-24 13:01:41 INFO: Best objective bound: 0.0
+2025-11-24 13:01:41 INFO: Number of branches  : 117
+2025-11-24 13:01:41 INFO: Wall time           : 0.03
+2025-11-24 13:01:41 INFO: Tardiness cost      : 0
+2025-11-24 13:01:41 INFO: Earliness cost      : 0
+2025-11-24 13:01:41 INFO: Deviation cost      : 0
+2025-11-24 13:01:41 INFO: Experiment 16 shift 2: 2880 to 4320
+2025-11-24 13:01:41 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:01:41 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 13:01:41 INFO: Model info ---------------
+2025-11-24 13:01:41 INFO: Number of preparable operations: 175
+2025-11-24 13:01:41 INFO: Number of previous operations  : 150
+2025-11-24 13:01:41 INFO: Number of active operation     : 2
+2025-11-24 13:01:41 INFO: Number of variables            : 393
+2025-11-24 13:01:41 INFO: Number of constraints          : 405
+2025-11-24 13:01:41 INFO: Solver info --------------
+2025-11-24 13:01:41 INFO: Status              : OPTIMAL
+2025-11-24 13:01:41 INFO: Objective value     : 285.0
+2025-11-24 13:01:41 INFO: Best objective bound: 285.0
+2025-11-24 13:01:41 INFO: Number of branches  : 186
+2025-11-24 13:01:41 INFO: Wall time           : 0.04
+2025-11-24 13:01:41 INFO: Tardiness cost      : 0
+2025-11-24 13:01:41 INFO: Earliness cost      : 0
+2025-11-24 13:01:41 INFO: Deviation cost      : 285
+2025-11-24 13:01:41 INFO: Experiment 16 shift 3: 4320 to 5760
+2025-11-24 13:01:41 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:01:41 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 13:01:41 INFO: Model info ---------------
+2025-11-24 13:01:41 INFO: Number of preparable operations: 259
+2025-11-24 13:01:41 INFO: Number of previous operations  : 175
+2025-11-24 13:01:41 INFO: Number of active operation     : 3
+2025-11-24 13:01:41 INFO: Number of variables            : 595
+2025-11-24 13:01:41 INFO: Number of constraints          : 608
+2025-11-24 13:01:41 INFO: Solver info --------------
+2025-11-24 13:01:41 INFO: Status              : OPTIMAL
+2025-11-24 13:01:41 INFO: Objective value     : 481.0
+2025-11-24 13:01:41 INFO: Best objective bound: 481.0
+2025-11-24 13:01:41 INFO: Number of branches  : 276
+2025-11-24 13:01:41 INFO: Wall time           : 0.07
+2025-11-24 13:01:41 INFO: Tardiness cost      : 0
+2025-11-24 13:01:41 INFO: Earliness cost      : 0
+2025-11-24 13:01:41 INFO: Deviation cost      : 481
+2025-11-24 13:01:41 INFO: Experiment 16 finished
+2025-11-24 13:01:52 INFO: Experiment 17 shift 1: 1440 to 2880
+2025-11-24 13:01:52 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:01:52 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-24 13:01:52 INFO: Model info ---------------
+2025-11-24 13:01:52 INFO: Number of preparable operations: 150
+2025-11-24 13:01:52 INFO: Number of previous operations  : 0
+2025-11-24 13:01:52 INFO: Number of active operation     : 0
+2025-11-24 13:01:52 INFO: Number of variables            : 330
+2025-11-24 13:01:52 INFO: Number of constraints          : 340
+2025-11-24 13:01:52 INFO: Solver info --------------
+2025-11-24 13:01:52 INFO: Status              : OPTIMAL
+2025-11-24 13:01:52 INFO: Objective value     : 0.0
+2025-11-24 13:01:52 INFO: Best objective bound: 0.0
+2025-11-24 13:01:52 INFO: Number of branches  : 95
+2025-11-24 13:01:52 INFO: Wall time           : 0.02
+2025-11-24 13:01:52 INFO: Tardiness cost      : 0
+2025-11-24 13:01:52 INFO: Earliness cost      : 0
+2025-11-24 13:01:52 INFO: Deviation cost      : 0
+2025-11-24 13:01:52 INFO: Experiment 17 shift 2: 2880 to 4320
+2025-11-24 13:01:52 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:01:52 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 13:01:52 INFO: Model info ---------------
+2025-11-24 13:01:52 INFO: Number of preparable operations: 175
+2025-11-24 13:01:52 INFO: Number of previous operations  : 150
+2025-11-24 13:01:52 INFO: Number of active operation     : 2
+2025-11-24 13:01:52 INFO: Number of variables            : 393
+2025-11-24 13:01:52 INFO: Number of constraints          : 405
+2025-11-24 13:01:52 INFO: Solver info --------------
+2025-11-24 13:01:52 INFO: Status              : OPTIMAL
+2025-11-24 13:01:52 INFO: Objective value     : 285.0
+2025-11-24 13:01:52 INFO: Best objective bound: 285.0
+2025-11-24 13:01:52 INFO: Number of branches  : 161
+2025-11-24 13:01:52 INFO: Wall time           : 0.04
+2025-11-24 13:01:52 INFO: Tardiness cost      : 0
+2025-11-24 13:01:52 INFO: Earliness cost      : 0
+2025-11-24 13:01:52 INFO: Deviation cost      : 285
+2025-11-24 13:01:52 INFO: Experiment 17 shift 3: 4320 to 5760
+2025-11-24 13:01:52 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:01:52 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 13:01:52 INFO: Model info ---------------
+2025-11-24 13:01:52 INFO: Number of preparable operations: 259
+2025-11-24 13:01:52 INFO: Number of previous operations  : 175
+2025-11-24 13:01:52 INFO: Number of active operation     : 3
+2025-11-24 13:01:52 INFO: Number of variables            : 595
+2025-11-24 13:01:52 INFO: Number of constraints          : 608
+2025-11-24 13:01:52 INFO: Solver info --------------
+2025-11-24 13:01:52 INFO: Status              : OPTIMAL
+2025-11-24 13:01:52 INFO: Objective value     : 481.0
+2025-11-24 13:01:52 INFO: Best objective bound: 481.0
+2025-11-24 13:01:52 INFO: Number of branches  : 117
+2025-11-24 13:01:52 INFO: Wall time           : 0.07
+2025-11-24 13:01:52 INFO: Tardiness cost      : 0
+2025-11-24 13:01:52 INFO: Earliness cost      : 0
+2025-11-24 13:01:52 INFO: Deviation cost      : 481
+2025-11-24 13:01:52 INFO: Experiment 17 finished
+2025-11-24 13:02:02 INFO: Experiment 18 shift 1: 1440 to 2880
+2025-11-24 13:02:02 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:02:02 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-24 13:02:02 INFO: Model info ---------------
+2025-11-24 13:02:02 INFO: Number of preparable operations: 150
+2025-11-24 13:02:02 INFO: Number of previous operations  : 0
+2025-11-24 13:02:02 INFO: Number of active operation     : 0
+2025-11-24 13:02:02 INFO: Number of variables            : 330
+2025-11-24 13:02:02 INFO: Number of constraints          : 340
+2025-11-24 13:02:02 INFO: Solver info --------------
+2025-11-24 13:02:02 INFO: Status              : OPTIMAL
+2025-11-24 13:02:02 INFO: Objective value     : 0.0
+2025-11-24 13:02:02 INFO: Best objective bound: 0.0
+2025-11-24 13:02:02 INFO: Number of branches  : 164
+2025-11-24 13:02:02 INFO: Wall time           : 0.03
+2025-11-24 13:02:02 INFO: Tardiness cost      : 0
+2025-11-24 13:02:02 INFO: Earliness cost      : 0
+2025-11-24 13:02:02 INFO: Deviation cost      : 0
+2025-11-24 13:02:02 INFO: Experiment 18 shift 2: 2880 to 4320
+2025-11-24 13:02:02 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:02:02 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 13:02:02 INFO: Model info ---------------
+2025-11-24 13:02:02 INFO: Number of preparable operations: 175
+2025-11-24 13:02:02 INFO: Number of previous operations  : 150
+2025-11-24 13:02:02 INFO: Number of active operation     : 2
+2025-11-24 13:02:02 INFO: Number of variables            : 393
+2025-11-24 13:02:02 INFO: Number of constraints          : 405
+2025-11-24 13:02:02 INFO: Solver info --------------
+2025-11-24 13:02:02 INFO: Status              : OPTIMAL
+2025-11-24 13:02:02 INFO: Objective value     : 285.0
+2025-11-24 13:02:02 INFO: Best objective bound: 285.0
+2025-11-24 13:02:02 INFO: Number of branches  : 98
+2025-11-24 13:02:02 INFO: Wall time           : 0.02
+2025-11-24 13:02:02 INFO: Tardiness cost      : 0
+2025-11-24 13:02:02 INFO: Earliness cost      : 0
+2025-11-24 13:02:02 INFO: Deviation cost      : 285
+2025-11-24 13:02:02 INFO: Experiment 18 shift 3: 4320 to 5760
+2025-11-24 13:02:02 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:02:02 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 13:02:02 INFO: Model info ---------------
+2025-11-24 13:02:02 INFO: Number of preparable operations: 259
+2025-11-24 13:02:02 INFO: Number of previous operations  : 175
+2025-11-24 13:02:02 INFO: Number of active operation     : 3
+2025-11-24 13:02:02 INFO: Number of variables            : 595
+2025-11-24 13:02:02 INFO: Number of constraints          : 608
+2025-11-24 13:02:02 INFO: Solver info --------------
+2025-11-24 13:02:02 INFO: Status              : OPTIMAL
+2025-11-24 13:02:02 INFO: Objective value     : 481.0
+2025-11-24 13:02:02 INFO: Best objective bound: 481.0
+2025-11-24 13:02:02 INFO: Number of branches  : 172
+2025-11-24 13:02:02 INFO: Wall time           : 0.06
+2025-11-24 13:02:02 INFO: Tardiness cost      : 0
+2025-11-24 13:02:02 INFO: Earliness cost      : 0
+2025-11-24 13:02:02 INFO: Deviation cost      : 481
+2025-11-24 13:02:02 INFO: Experiment 18 finished
+2025-11-24 13:20:26 INFO: Experiment 21 shift 1: 1440 to 2880
+2025-11-24 13:20:26 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:20:26 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 0
+2025-11-24 13:20:26 INFO: Model info ---------------
+2025-11-24 13:20:26 INFO: Number of preparable operations: 150
+2025-11-24 13:20:26 INFO: Number of previous operations  : 0
+2025-11-24 13:20:26 INFO: Number of active operation     : 0
+2025-11-24 13:20:26 INFO: Number of variables            : 330
+2025-11-24 13:20:26 INFO: Number of constraints          : 340
+2025-11-24 13:20:26 INFO: Solver info --------------
+2025-11-24 13:20:26 INFO: Status              : OPTIMAL
+2025-11-24 13:20:26 INFO: Objective value     : 0.0
+2025-11-24 13:20:26 INFO: Best objective bound: 0.0
+2025-11-24 13:20:26 INFO: Number of branches  : 158
+2025-11-24 13:20:26 INFO: Wall time           : 0.03
+2025-11-24 13:20:26 INFO: Tardiness cost      : 0
+2025-11-24 13:20:26 INFO: Earliness cost      : 0
+2025-11-24 13:20:26 INFO: Deviation cost      : 0
+2025-11-24 13:20:26 INFO: Experiment 21 shift 2: 2880 to 4320
+2025-11-24 13:20:26 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:20:26 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 13:20:26 INFO: Model info ---------------
+2025-11-24 13:20:26 INFO: Number of preparable operations: 175
+2025-11-24 13:20:26 INFO: Number of previous operations  : 150
+2025-11-24 13:20:26 INFO: Number of active operation     : 2
+2025-11-24 13:20:26 INFO: Number of variables            : 393
+2025-11-24 13:20:26 INFO: Number of constraints          : 405
+2025-11-24 13:20:26 INFO: Solver info --------------
+2025-11-24 13:20:26 INFO: Status              : OPTIMAL
+2025-11-24 13:20:26 INFO: Objective value     : 285.0
+2025-11-24 13:20:26 INFO: Best objective bound: 285.0
+2025-11-24 13:20:26 INFO: Number of branches  : 131
+2025-11-24 13:20:26 INFO: Wall time           : 0.04
+2025-11-24 13:20:26 INFO: Tardiness cost      : 0
+2025-11-24 13:20:26 INFO: Earliness cost      : 0
+2025-11-24 13:20:26 INFO: Deviation cost      : 285
+2025-11-24 13:20:26 INFO: Experiment 21 shift 3: 4320 to 5760
+2025-11-24 13:20:26 INFO: Building model for absolute lateness and start deviation minimization
+2025-11-24 13:20:26 INFO: Model weights: w_t = 1, w_e = 0, w_dev = 1
+2025-11-24 13:20:26 INFO: Model info ---------------
+2025-11-24 13:20:26 INFO: Number of preparable operations: 259
+2025-11-24 13:20:26 INFO: Number of previous operations  : 175
+2025-11-24 13:20:26 INFO: Number of active operation     : 3
+2025-11-24 13:20:26 INFO: Number of variables            : 595
+2025-11-24 13:20:26 INFO: Number of constraints          : 608
+2025-11-24 13:20:26 INFO: Solver info --------------
+2025-11-24 13:20:26 INFO: Status              : OPTIMAL
+2025-11-24 13:20:26 INFO: Objective value     : 481.0
+2025-11-24 13:20:26 INFO: Best objective bound: 481.0
+2025-11-24 13:20:26 INFO: Number of branches  : 176
+2025-11-24 13:20:26 INFO: Wall time           : 0.11
+2025-11-24 13:20:26 INFO: Tardiness cost      : 0
+2025-11-24 13:20:26 INFO: Earliness cost      : 0
+2025-11-24 13:20:26 INFO: Deviation cost      : 481
+2025-11-24 13:20:26 INFO: Experiment 21 finished

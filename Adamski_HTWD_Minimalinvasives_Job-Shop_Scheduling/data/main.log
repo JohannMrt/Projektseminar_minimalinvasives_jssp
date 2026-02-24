@@ -1,0 +1,70 @@
+2025-11-23 20:01:38 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-23 20:01:43 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-23 20:02:47 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-23 20:03:20 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-23 20:03:29 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-23 20:03:35 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-23 20:06:38 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-23 20:07:00 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-23 20:08:34 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-23 20:08:57 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-23 20:09:00 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 12:28:47 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 12:37:40 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 12:37:47 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 12:37:56 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 12:52:04 ERROR: Experiment insert failed for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80'): (sqlite3.OperationalError) no such table: routing_source
+[SQL: SELECT routing_source.id AS routing_source_id, routing_source.name AS routing_source_name 
+FROM routing_source 
+WHERE routing_source.name = ?]
+[parameters: ('Fisher and Thompson 10x10',)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-24 13:01:41 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 13:01:52 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 13:02:02 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 13:17:12 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 13:20:04 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 13:20:26 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('0.80').
+2025-11-24 13:29:56 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 13:36:22 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 13:36:49 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 13:39:18 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 13:50:31 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 13:55:01 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 13:59:21 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 14:33:39 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 14:43:33 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 14:47:51 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-11-24 14:50:32 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:29:00 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:31:46 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:47:03 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:49:57 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:51:08 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:51:32 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:53:11 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:54:57 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 14:56:35 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 15:24:58 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-01 15:35:01 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:36:21 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:37:17 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:40:29 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:41:51 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:48:31 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:29:43 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:36:42 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:42:59 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-07 09:49:34 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 12:46:11 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:02:29 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:32:16 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:43:52 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:50:00 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:50:47 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:51:55 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:52:21 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:55:02 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 13:57:00 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 14:02:42 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').
+2025-12-15 14:40:31 INFO: Experiment insert successful for source_name = 'Fisher and Thompson 10x10', max_bottleneck_utilization = Decimal('1.00').

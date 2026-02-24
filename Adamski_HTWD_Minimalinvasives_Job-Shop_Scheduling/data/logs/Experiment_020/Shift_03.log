@@ -1,0 +1,174 @@
+
+Starting CP-SAT solver v9.14.6206
+Parameters: max_time_in_seconds: 21600 log_search_progress: true num_search_workers: 8 relative_gap_limit: 0.002
+
+Initial optimization model '': (model_fingerprint: 0x4f57a15045ea0140)
+#Variables: 1'251 (#ints: 293 in objective) (958 primary variables)
+  - 293 in [0,33184]
+  - 20 in [1440,33184]
+  - 278 in [2880,33184]
+  - 660 in [4320,33184]
+#kInterval: 485 (#fixed: 6)
+#kLinMax: 293 (#expressions: 586)
+#kLinear1: 72
+#kLinear2: 407
+#kNoOverlap: 10 (#intervals: 485, #fixed_intervals: 6)
+
+Starting presolve at 0.00s
+  2.46e-04s  0.00e+00d  [DetectDominanceRelations] 
+  6.39e-03s  0.00e+00d  [operations_research::sat::CpModelPresolver::PresolveToFixPoint] #num_loops=10 #num_dual_strengthening=1 
+  1.90e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::ExtractEncodingFromLinear] 
+  9.19e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateColumns] 
+  2.91e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateConstraints] 
+[Symmetry] Graph for symmetry has 3'141 nodes and 3'134 arcs.
+[Symmetry] Symmetry computation done. time: 0.0002703 dtime: 0.00037786
+  3.03e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateConstraintsWithDifferentEnforcements] 
+  2.07e-03s  2.34e-05d  [operations_research::sat::CpModelPresolver::Probe] #new_bounds=145 
+  9.20e-06s  0.00e+00d  [MaxClique] 
+  2.37e-04s  0.00e+00d  [DetectDominanceRelations] 
+  1.94e-03s  0.00e+00d  [operations_research::sat::CpModelPresolver::PresolveToFixPoint] #num_loops=3 #num_dual_strengthening=2 
+  1.28e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::ProcessAtMostOneAndLinear] 
+  3.12e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateConstraints] 
+  3.22e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateConstraintsWithDifferentEnforcements] 
+  1.11e-04s  3.31e-06d  [operations_research::sat::CpModelPresolver::DetectDominatedLinearConstraints] #relevant_constraints=551 
+  9.85e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDifferentVariables] 
+  8.30e-06s  0.00e+00d  [operations_research::sat::CpModelPresolver::ProcessSetPPC] 
+  1.39e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::FindAlmostIdenticalLinearConstraints] 
+  3.30e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::FindBigAtMostOneAndLinearOverlap] 
+  8.52e-05s  2.15e-05d  [operations_research::sat::CpModelPresolver::FindBigVerticalLinearOverlap] 
+  9.20e-06s  0.00e+00d  [operations_research::sat::CpModelPresolver::FindBigHorizontalLinearOverlap] 
+  1.61e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::MergeClauses] 
+  2.51e-04s  0.00e+00d  [DetectDominanceRelations] 
+  1.38e-03s  0.00e+00d  [operations_research::sat::CpModelPresolver::PresolveToFixPoint] #num_loops=1 #num_dual_strengthening=1 
+  2.32e-04s  0.00e+00d  [DetectDominanceRelations] 
+  1.30e-03s  0.00e+00d  [operations_research::sat::CpModelPresolver::PresolveToFixPoint] #num_loops=1 #num_dual_strengthening=1 
+  5.09e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateColumns] 
+  2.91e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateConstraints] 
+[Symmetry] Graph for symmetry has 3'120 nodes and 3'105 arcs.
+[Symmetry] Symmetry computation done. time: 0.0001839 dtime: 0.00037539
+  2.85e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateConstraintsWithDifferentEnforcements] 
+  1.69e-03s  5.26e-06d  [operations_research::sat::CpModelPresolver::Probe] 
+  8.50e-06s  0.00e+00d  [MaxClique] 
+  2.34e-04s  0.00e+00d  [DetectDominanceRelations] 
+  1.30e-03s  0.00e+00d  [operations_research::sat::CpModelPresolver::PresolveToFixPoint] #num_loops=1 #num_dual_strengthening=1 
+  1.28e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::ProcessAtMostOneAndLinear] 
+  2.76e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateConstraints] 
+  2.63e-04s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDuplicateConstraintsWithDifferentEnforcements] 
+  8.50e-05s  3.31e-06d  [operations_research::sat::CpModelPresolver::DetectDominatedLinearConstraints] #relevant_constraints=551 
+  9.11e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::DetectDifferentVariables] 
+  7.40e-06s  0.00e+00d  [operations_research::sat::CpModelPresolver::ProcessSetPPC] 
+  1.31e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::FindAlmostIdenticalLinearConstraints] 
+  3.30e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::FindBigAtMostOneAndLinearOverlap] 
+  8.00e-05s  2.15e-05d  [operations_research::sat::CpModelPresolver::FindBigVerticalLinearOverlap] 
+  8.40e-06s  0.00e+00d  [operations_research::sat::CpModelPresolver::FindBigHorizontalLinearOverlap] 
+  1.67e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::MergeClauses] 
+  2.51e-04s  0.00e+00d  [DetectDominanceRelations] 
+  1.34e-03s  0.00e+00d  [operations_research::sat::CpModelPresolver::PresolveToFixPoint] #num_loops=1 #num_dual_strengthening=1 
+  6.72e-05s  0.00e+00d  [operations_research::sat::CpModelPresolver::ExpandObjective] 
+
+Presolve summary:
+  - 520 affine relations were detected.
+  - rule 'TODO dual: only one blocking constraint?' was applied 2'110 times.
+  - rule 'TODO dual: only one unspecified blocking constraint?' was applied 1'008 times.
+  - rule 'affine: new relation' was applied 520 times.
+  - rule 'dual: reduced domain' was applied 32 times.
+  - rule 'intervals: removed unused interval' was applied 6 times.
+  - rule 'lin_max: converted abs to equality' was applied 41 times.
+  - rule 'lin_max: propagate domain from x to abs(x)' was applied 337 times.
+  - rule 'lin_max: rewrite with precedences' was applied 144 times.
+  - rule 'lin_max: target domain reduced' was applied 144 times.
+  - rule 'linear1: x in domain' was applied 54 times.
+  - rule 'linear: always true' was applied 162 times.
+  - rule 'linear: reduced variable domains' was applied 2'393 times.
+  - rule 'linear: remapped using affine relations' was applied 1'118 times.
+  - rule 'no_overlap: split into disjoint components' was applied 6 times.
+  - rule 'presolve: 0 unused variables removed.' was applied 1 time.
+  - rule 'presolve: iteration' was applied 2 times.
+
+Presolved optimization model '': (model_fingerprint: 0x818e0bd305be1bb1)
+#Variables: 731 (#ints: 293 in objective) (479 primary variables)
+  - 521 different domains in [0,33163] with a largest complexity of 1.
+#kInterval: 479
+#kLinMax: 108 (#expressions: 216)
+#kLinear2: 551
+#kNoOverlap: 10 (#intervals: 479)
+[Symmetry] Graph for symmetry has 2'600 nodes and 3'105 arcs.
+[Symmetry] Symmetry computation done. time: 0.0001611 dtime: 0.00034419
+
+Preloading model.
+#Bound   0.03s best:inf   next:[7200,10382130] initial_domain
+#Model   0.03s var:731/731 constraints:1148/1148
+
+Starting search at 0.03s with 8 workers.
+6 full problem subsolvers: [core, default_lp, fixed, max_lp, no_lp, quick_restart]
+2 first solution subsolvers: [fj, fs_random_no_lp]
+13 interleaved subsolvers: [feasibility_pump, graph_arc_lns, graph_cst_lns, graph_dec_lns, graph_var_lns, ls, rins/rens, rnd_cst_lns, rnd_var_lns, scheduling_intervals_lns, scheduling_precedences_lns, scheduling_resource_windows_lns, scheduling_time_window_lns]
+3 helper subsolvers: [neighborhood_helper, synchronization_agent, update_gap_integral]
+
+#Bound   0.06s best:inf   next:[7380,10382130] max_lp
+#1       0.06s best:300584 next:[7380,300583] fs_random_no_lp
+#Bound   0.12s best:300584 next:[8434,300583] max_lp
+#2       0.16s best:283676 next:[8434,283675] fixed
+#Bound   0.16s best:283676 next:[8897,283675] max_lp
+#Bound   0.20s best:283676 next:[11795,283675] max_lp
+#3       0.22s best:197758 next:[11795,197757] quick_restart
+#4       0.38s best:197757 next:[11795,197756] fixed
+#5       0.54s best:197493 next:[11795,197492] quick_restart
+#6       0.59s best:197465 next:[11795,197464] quick_restart
+#7       0.64s best:197035 next:[11795,197034] quick_restart
+#8       0.69s best:197034 next:[11795,197033] fixed
+#9       0.75s best:197033 next:[11795,197032] fixed
+#10      0.79s best:197032 next:[11795,197031] fixed
+#11      0.86s best:197031 next:[11795,197030] fixed
+#12      1.05s best:196937 next:[11795,196936] quick_restart
+#13      1.09s best:196936 next:[11795,196935] quick_restart
+#14      1.16s best:105910 next:[11795,105909] max_lp
+#15      1.47s best:76688 next:[11795,76687] rins_lp_lns (d=5.00e-01 s=11 t=0.10 p=0.00 stall=0 h=base)
+#16      1.57s best:76650 next:[11795,76649] quick_restart
+#17      2.20s best:72773 next:[11795,72772] graph_arc_lns (d=5.00e-01 s=13 t=0.10 p=0.00 stall=0 h=base)
+#18      2.22s best:71605 next:[11795,71604] graph_dec_lns (d=5.00e-01 s=15 t=0.10 p=0.00 stall=0 h=base)
+#19      2.37s best:71535 next:[11795,71534] quick_restart
+#20      2.53s best:71528 next:[11795,71527] quick_restart
+#21      2.58s best:71526 next:[11795,71525] quick_restart
+#22      3.40s best:71468 next:[11795,71467] quick_restart
+#23      3.54s best:71118 next:[11795,71117] quick_restart
+#24      4.24s best:71051 next:[11795,71050] quick_restart
+#25      4.29s best:71032 next:[11795,71031] quick_restart
+#26      4.40s best:70558 next:[11795,70557] quick_restart
+#27      4.47s best:70556 next:[11795,70555] quick_restart
+#28      4.81s best:70554 next:[11795,70553] quick_restart
+#29      4.91s best:70504 next:[11795,70503] quick_restart
+#30      4.94s best:70439 next:[11795,70438] scheduling_resource_windows_lns (d=5.00e-01 s=18 t=0.10 p=0.00 stall=0 h=base) [hint] [combined with: quick_restart...]
+#31      5.49s best:70378 next:[11795,70377] quick_restart
+#32      5.95s best:70143 next:[11795,70142] quick_restart
+#33      6.04s best:70142 next:[11795,70141] quick_restart
+#34      6.63s best:70136 next:[11795,70135] quick_restart
+#35      6.69s best:70126 next:[11795,70125] quick_restart
+#36      6.82s best:70120 next:[11795,70119] quick_restart
+#37      7.23s best:60144 next:[11795,60143] graph_dec_lns (d=7.07e-01 s=21 t=0.10 p=1.00 stall=0 h=base)
+#38      7.23s best:60128 next:[11795,60127] graph_dec_lns (d=7.07e-01 s=21 t=0.10 p=1.00 stall=0 h=base) [combined with: quick_restart...]
+#39      7.27s best:59294 next:[11795,59293] ls_restart_compound_perturb(batch:1 lin{mvs:0 evals:985} gen{mvs:105 evals:4'046} comp{mvs:11 btracks:47} #w_updates:0 #perturb:0)
+#40      8.39s best:59290 next:[11795,59289] ls_restart_compound(batch:1 lin{mvs:0 evals:1'078} gen{mvs:96 evals:4'415} comp{mvs:8 btracks:44} #w_updates:1 #perturb:0)
+#41      9.13s best:59034 next:[11795,59033] rnd_var_lns (d=2.93e-01 s=36 t=0.10 p=0.00 stall=0 h=base)
+#42      9.15s best:57888 next:[11795,57887] rnd_var_lns (d=4.62e-01 s=37 t=0.10 p=0.50 stall=0 h=base)
+#43      9.45s best:56946 next:[11795,56945] graph_cst_lns (d=2.93e-01 s=41 t=0.10 p=0.00 stall=0 h=base)
+#44      9.50s best:56695 next:[11795,56694] graph_arc_lns (d=2.93e-01 s=42 t=0.10 p=0.00 stall=0 h=base)
+#45      9.69s best:53800 next:[11795,53799] rins_lp_lns (d=2.93e-01 s=43 t=0.10 p=0.00 stall=0 h=base)
+#46      9.84s best:51580 next:[11795,51579] graph_arc_lns (d=4.62e-01 s=44 t=0.10 p=0.50 stall=0 h=base)
+#47     10.17s best:48266 next:[11795,48265] graph_cst_lns (d=4.62e-01 s=47 t=0.10 p=0.50 stall=0 h=base)
+#48     10.30s best:48235 next:[11795,48234] graph_var_lns (d=2.93e-01 s=48 t=0.10 p=0.00 stall=0 h=base) [combined with: graph_cst_lns (d=4.6...]
+#49     10.97s best:47021 next:[11795,47020] graph_arc_lns (d=6.41e-01 s=51 t=0.10 p=0.67 stall=0 h=base)
+#50     10.97s best:46375 next:[11795,46374] ls_restart_compound(batch:1 lin{mvs:0 evals:92} gen{mvs:7 evals:426} comp{mvs:7 btracks:0} #w_updates:0 #perturb:0)
+#51     10.99s best:46122 next:[11795,46121] rnd_cst_lns (d=2.93e-01 s=55 t=0.10 p=0.00 stall=0 h=base)
+#52     11.19s best:45280 next:[11795,45279] rnd_cst_lns (d=4.62e-01 s=56 t=0.10 p=0.50 stall=0 h=base)
+#53     11.91s best:42145 next:[11795,42144] rins_lp_lns (d=4.62e-01 s=52 t=0.10 p=0.50 stall=0 h=base)
+#54     11.92s best:41625 next:[11795,41624] ls_restart_decay_compound(batch:1 lin{mvs:0 evals:191} gen{mvs:15 evals:895} comp{mvs:15 btracks:0} #w_updates:0 #perturb:0)
+#55     11.94s best:40583 next:[11795,40582] graph_var_lns (d=1.86e-01 s=61 t=0.10 p=0.00 stall=0 h=base)
+#56     12.32s best:39157 next:[11795,39156] graph_dec_lns (d=5.38e-01 s=65 t=0.10 p=0.50 stall=0 h=base)
+#57     12.47s best:38889 next:[11795,38888] graph_var_lns (d=2.79e-01 s=62 t=0.10 p=0.33 stall=0 h=base) [combined with: graph_dec_lns (d=5.3...]
+#58     13.01s best:37961 next:[11795,37960] rnd_cst_lns (d=6.41e-01 s=66 t=0.10 p=0.67 stall=0 h=base)
+#59     13.01s best:37480 next:[11795,37479] ls_restart_decay_compound(batch:1 lin{mvs:0 evals:159} gen{mvs:23 evals:925} comp{mvs:9 btracks:7} #w_updates:0 #perturb:0)
+#60     13.09s best:36792 next:[11795,36791] graph_dec_lns (d=6.92e-01 s=67 t=0.10 p=0.67 stall=0 h=base)
+#61     13.11s best:36164 next:[11795,36163] rnd_var_lns (d=4.81e-01 s=74 t=0.10 p=0.50 stall=0 h=base)
+#62     13.73s best:34459 next:[11795,34458] rnd_var_lns (d=6.31e-01 s=76 t=0.10 p=0.60 stall=0 h=base)
+#63     13.73s best:34384 next:[11795,34383] ls_restart_decay_compound(batch:1 lin{mvs:0 evals:76} gen{mvs:9 evals:572} comp{mvs:3 btracks:3} #w_updates:0 #perturb:0)
