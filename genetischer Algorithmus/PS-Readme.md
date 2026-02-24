@@ -429,6 +429,48 @@ Best trial:
     mut_prob:        0.23
 ```
 
+#### Anzeigen der 10 besten Trials in DB
+
+```
+WITH top_trials AS (
+    SELECT
+        t.trial_id,
+        tv.value
+    FROM trials t
+    JOIN trial_values tv
+        ON tv.trial_id = t.trial_id
+    WHERE t.state = 'COMPLETE'
+    ORDER BY tv.value ASC
+    LIMIT 10
+),
+param_means AS (
+    SELECT
+        tp.param_name,
+        AVG(tp.param_value) AS mean_param_value
+    FROM trial_params tp
+    JOIN top_trials tt
+        ON tt.trial_id = tp.trial_id
+    GROUP BY tp.param_name
+)
+SELECT
+    tt.trial_id,
+    tt.value AS objective_value,
+    GROUP_CONCAT(
+        tp.param_name || '=' || tp.param_value
+        || ' (mean=' || ROUND(pm.mean_param_value, 6) || ')',
+        ', '
+    ) AS parameter_kombination
+FROM top_trials tt
+JOIN trial_params tp
+    ON tp.trial_id = tt.trial_id
+JOIN param_means pm
+    ON pm.param_name = tp.param_name
+GROUP BY
+    tt.trial_id,
+    tt.value
+ORDER BY
+    tt.value ASC;
+```
 ---
 
 ### `runtime_messung.py`
